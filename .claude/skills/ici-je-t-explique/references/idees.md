@@ -43,6 +43,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-11-26 | La posture et le poignet (santé) | `videos/2026-11-26_Posture.mp4` |
 | 2026-11-27 | Le setup d'un streamer (streaming) | `videos/2026-11-27_Setup_stream.mp4` |
 | 2026-11-28 | C'est quoi un noob ? (culture, mots du gaming) | `videos/2026-11-28_Noob.mp4` |
+| 2026-11-29 | Les shaders qui compilent (technique), sans voix en attente du MP3 | `videos/2026-11-29_Shaders_sans_voix.mp4` |
 
 ---
 
@@ -53,7 +54,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**La hitbox** : « Tu étais SÛR de l'avoir touché… »~~
 - **Le netcode / le rollback** : « Pourquoi tu te fais tuer derrière un mur ? »
 - ~~**Le tick rate des serveurs** : « Le serveur ne te voit pas en continu. »~~
-- **Les shaders qui compilent** : « Pourquoi ton jeu rame les 5 premières minutes ? »
+- ~~**Les shaders qui compilent** : « Pourquoi ton jeu rame les 5 premières minutes ? »~~
 - ~~**Le DLSS / l'upscaling** : « Ta carte graphique triche… et c'est tant mieux. »~~
 - ~~**Le V-Sync et le tearing** : « Ton écran se déchire en deux ? »~~
 - **Le SSD et les chargements** : « Pourquoi plus aucun jeu ne charge comme sur PS2. »

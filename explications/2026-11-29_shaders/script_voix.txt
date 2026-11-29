@@ -1,0 +1,11 @@
+Tu lances un nouveau jeu sur PC, et les premières minutes, ça saccade dès qu'un nouvel effet apparaît. Ce n'est pas forcément ta machine : ce sont les shaders.
+
+Un shader, c'est un petit programme qui dit à ta carte graphique comment dessiner la lumière, l'eau ou les explosions. Avant de servir, il doit être compilé : traduit pour ta carte.
+
+Sur console, tout le monde a exactement la même machine. Les shaders sont donc préparés à l'avance et livrés avec le jeu.
+
+Sur PC, chaque config est différente. Exemple : à la première explosion, ta carte compile le shader sur le moment, et l'image se fige une fraction de seconde. La fois d'après, c'est fluide.
+
+Beaucoup de jeux compilent maintenant tout au premier lancement, avec une barre de chargement. C'est long, mais laisse-la finir : tu éviteras des saccades en jeu.
+
+Et toi, c'est quel jeu qui t'a fait le coup ? Dis-le en commentaire, et abonne-toi pour la suite.

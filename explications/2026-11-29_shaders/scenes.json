@@ -1,0 +1,179 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi les *shaders* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi ça *rame* au début ?",
+      "voix": "Tu lances un nouveau jeu sur PC, et les premières minutes, ça saccade dès qu'un nouvel effet apparaît. Ce n'est pas forcément ta machine : ce sont les shaders.",
+      "illustration": {
+        "type": "icone",
+        "nom": "pc",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un shader = *une recette*",
+      "detail": "Pour dessiner lumières et effets",
+      "voix": "Un shader, c'est un petit programme qui dit à ta carte graphique comment dessiner la lumière, l'eau ou les explosions. Avant de servir, il doit être compilé : traduit pour ta carte.",
+      "illustration": {
+        "type": "icone",
+        "nom": "gpu",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Sur console : *déjà prêt*",
+      "detail": "Tout le monde a la même machine",
+      "voix": "Sur console, tout le monde a exactement la même machine. Les shaders sont donc préparés à l'avance et livrés avec le jeu.",
+      "illustration": {
+        "type": "icone",
+        "nom": "console",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Sur PC, *ça calcule en direct*",
+      "voix": "Sur PC, chaque config est différente. Exemple : à la première explosion, ta carte compile le shader sur le moment, et l'image se fige une fraction de seconde. La fois d'après, c'est fluide.",
+      "fenetres": [
+        {
+          "titre": "Première fois",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 24,
+                "taille": 40,
+                "arme": true
+              },
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 78,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "tir",
+                "de": "toi",
+                "vers": "ennemi",
+                "duree": 0.18
+              },
+              {
+                "t": 0.7,
+                "action": "impact",
+                "sur": "ennemi"
+              },
+              {
+                "t": 0.75,
+                "action": "lag",
+                "x": 50,
+                "y": 60,
+                "duree": 0.9
+              },
+              {
+                "t": 1.7,
+                "action": "texte",
+                "x": 52,
+                "y": 44,
+                "texte": "SACCADE",
+                "couleur": "accent3",
+                "duree": 1.6,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Fois d'après",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 24,
+                "taille": 40,
+                "arme": true
+              },
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 78,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "tir",
+                "de": "toi",
+                "vers": "ennemi",
+                "duree": 0.18
+              },
+              {
+                "t": 0.7,
+                "action": "impact",
+                "sur": "ennemi"
+              },
+              {
+                "t": 0.9,
+                "action": "texte",
+                "x": 52,
+                "y": 44,
+                "texte": "FLUIDE",
+                "couleur": "accent2",
+                "duree": 2.2,
+                "taille": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Ce que tu peux *faire*",
+      "items": [
+        "Laisse finir la compilation",
+        "Garde le cache des shaders",
+        "Patiente, ça s'améliore"
+      ],
+      "icones": [
+        "chrono",
+        "check",
+        "etoile"
+      ],
+      "voix": "Beaucoup de jeux compilent maintenant tout au premier lancement, avec une barre de chargement. C'est long, mais laisse-la finir : tu éviteras des saccades en jeu."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton jeu *saccade* aussi ?",
+      "voix": "Et toi, c'est quel jeu qui t'a fait le coup ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Tous les jeux récents",
+          "Je croyais que mon PC mourait",
+          "Vive la console",
+          "GG",
+          "Barre de shaders interminable"
+        ]
+      }
+    }
+  ]
+}
