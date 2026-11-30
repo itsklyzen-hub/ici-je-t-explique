@@ -44,6 +44,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-11-27 | Le setup d'un streamer (streaming) | `videos/2026-11-27_Setup_stream.mp4` |
 | 2026-11-28 | C'est quoi un noob ? (culture, mots du gaming) | `videos/2026-11-28_Noob.mp4` |
 | 2026-11-29 | Les shaders qui compilent (technique), sans voix en attente du MP3 | `videos/2026-11-29_Shaders_sans_voix.mp4` |
+| 2026-11-30 | L'early access (business), sans voix en attente du MP3 | `videos/2026-11-30_Early_access_sans_voix.mp4` |
 
 ---
 
@@ -76,7 +77,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**Les jeux free-to-play** : « Gratuit… mais comment ils gagnent des milliards ? »~~
 - ~~**Les loot boxes** : « Pourquoi c'est interdit dans certains pays ? »~~
 - ~~**Le battle pass** : « Pourquoi tu te sens obligé de le finir. »~~
-- **L'early access** : « Payer pour un jeu pas fini, c'est normal ? »
+- ~~**L'early access** : « Payer pour un jeu pas fini, c'est normal ? »~~
 - ~~**Les remasters et les remakes** : « Quelle différence, au juste ? »~~
 - **Le crunch** : « Pourquoi les jeux sortent buggés. »
 - ~~**Les jeux AAA, AA et indés** : « Les lettres, ça veut dire quoi ? »~~

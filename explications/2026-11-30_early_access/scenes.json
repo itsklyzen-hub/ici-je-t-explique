@@ -1,0 +1,164 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Comprendre *l'early access*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Payer un jeu *pas fini* ?",
+      "voix": "Tu achètes un jeu, et c'est écrit en gros : accès anticipé. Le jeu n'est pas fini, et pourtant tu payes. C'est normal, ça ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "telechargement",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un jeu *en chantier*",
+      "detail": "Jouable, mais pas terminé",
+      "voix": "L'early access, ou accès anticipé, c'est un jeu jouable mais encore en développement. Tu l'achètes maintenant, et il continue d'évoluer avec des mises à jour.",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Le deal : *tes retours*",
+      "detail": "Les devs écoutent les joueurs",
+      "voix": "Le deal : les développeurs touchent de l'argent pour finir le jeu, et les joueurs donnent leurs avis pour l'améliorer. Plusieurs jeux très connus sont nés comme ça.",
+      "illustration": {
+        "type": "icone",
+        "nom": "bulle",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Le jeu *grandit* avec toi",
+      "voix": "Exemple : au début, ton perso a juste une arme et un seul niveau. Mise à jour après mise à jour, il gagne des armes, des zones, des modes de jeu.",
+      "fenetres": [
+        {
+          "titre": "Au début",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 45,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.6,
+                "action": "bulle",
+                "qui": "toi",
+                "texte": "C'est tout ?",
+                "duree": 1.6
+              },
+              {
+                "t": 0.8,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "surpris"
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Plus tard",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "petit": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 45,
+                "taille": 38
+              },
+              "grand": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 45,
+                "taille": 50,
+                "arme": true,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.6,
+                "action": "flash"
+              },
+              {
+                "t": 0.65,
+                "action": "disparait",
+                "qui": "petit"
+              },
+              {
+                "t": 0.7,
+                "action": "apparait",
+                "qui": "grand"
+              },
+              {
+                "t": 0.9,
+                "action": "texte",
+                "x": 76,
+                "y": 40,
+                "texte": "MISE À JOUR !",
+                "couleur": "accent",
+                "duree": 2.2,
+                "taille": 11
+              },
+              {
+                "t": 1.4,
+                "action": "saute",
+                "qui": "grand",
+                "duree": 0.5,
+                "hauteur": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "*Avant* d'acheter",
+      "items": [
+        "Lis les avis récents",
+        "Vérifie les mises à jour",
+        "Achète-le tel qu'il est"
+      ],
+      "icones": [
+        "etoile",
+        "telechargement",
+        "check"
+      ],
+      "voix": "Mais attention : rien n'oblige un jeu à sortir un jour en version finale. Avant d'acheter, lis les avis récents, vérifie que les mises à jour tombent souvent, et achète-le pour ce qu'il est déjà."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu achètes *en accès anticipé* ?",
+      "voix": "Et toi, tu achètes des jeux en accès anticipé, ou tu attends la version finale ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Toujours, j'adore",
+          "J'attends la 1.0",
+          "Je me suis fait avoir",
+          "GG",
+          "Ça dépend du studio"
+        ]
+      }
+    }
+  ]
+}
