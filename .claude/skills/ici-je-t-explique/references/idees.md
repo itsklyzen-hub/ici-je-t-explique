@@ -45,6 +45,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-11-28 | C'est quoi un noob ? (culture, mots du gaming) | `videos/2026-11-28_Noob.mp4` |
 | 2026-11-29 | Les shaders qui compilent (technique), sans voix en attente du MP3 | `videos/2026-11-29_Shaders_sans_voix.mp4` |
 | 2026-11-30 | L'early access (business), sans voix en attente du MP3 | `videos/2026-11-30_Early_access_sans_voix.mp4` |
+| 2026-12-01 | C'est quoi un tryhard ? (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-01_Tryhard_sans_voix.mp4` |
 
 ---
 
@@ -95,7 +96,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**C'est quoi un speedrun ?** : « Finir un jeu en 5 minutes en passant à travers les murs. »~~
 - **Les glitches légendaires** : « Le bug qui est devenu une technique pro. »
 - ~~**Les easter eggs** : « Le premier secret caché dans un jeu vidéo. »~~
-- **Les mots du gaming** : « Noob, tryhard, toxic : les vraies définitions. » (série possible, un mot par vidéo ; ~~noob~~ fait le 2026-11-28)
+- **Les mots du gaming** : « Noob, tryhard, toxic : les vraies définitions. » (série possible, un mot par vidéo ; ~~noob~~ fait le 2026-11-28, ~~tryhard~~ le 2026-12-01)
 - ~~**Pourquoi les jeux ont des « boss »** : « D'où vient l'idée du gros méchant de fin de niveau ? »~~
 - ~~**La rétrocompatibilité** : « Pourquoi tes vieux jeux ne marchent plus. »~~
 

@@ -1,0 +1,196 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi un *tryhard* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Arrête de *tryhard* !",
+      "voix": "Tu gagnes une partie tranquille, et quelqu'un t'écrit : arrête de tryhard. Mais c'est quoi, au juste, un tryhard ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "bulle",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Tryhard = *qui force trop*",
+      "detail": "Mot à mot : essaie fort",
+      "voix": "En anglais, tryhard veut dire celui qui essaie trop fort. En jeu, c'est le joueur qui donne tout, même dans une partie censée être juste pour rigoler.",
+      "illustration": {
+        "type": "icone",
+        "nom": "eclair",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "On dit aussi *sweaty*",
+      "detail": "Celui qui transpire sur sa manette",
+      "voix": "On dit aussi sweaty, celui qui transpire. Le mot s'est répandu vers les années deux mille dix, sur les jeux de tir en ligne, puis un peu partout.",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Partie fun, *joueur à fond*",
+      "voix": "Exemple : tout le monde fait n'importe quoi dans une partie fun. Sauf un joueur, concentré à fond, qui élimine tout le monde en criant des ordres.",
+      "fenetres": [
+        {
+          "titre": "Les autres",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "a": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 38
+              },
+              "b": {
+                "forme": "perso",
+                "couleur": "gris",
+                "x": 68,
+                "taille": 38,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "saute",
+                "qui": "a",
+                "duree": 0.5,
+                "hauteur": 12
+              },
+              {
+                "t": 0.7,
+                "action": "saute",
+                "qui": "b",
+                "duree": 0.5,
+                "hauteur": 12
+              },
+              {
+                "t": 1.0,
+                "action": "expression",
+                "qui": "a",
+                "expression": "content"
+              },
+              {
+                "t": 1.2,
+                "action": "bulle",
+                "qui": "b",
+                "texte": "Lol",
+                "duree": 1.6
+              },
+              {
+                "t": 1.8,
+                "action": "saute",
+                "qui": "a",
+                "duree": 0.5,
+                "hauteur": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Le tryhard",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "t": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 24,
+                "taille": 42,
+                "arme": true,
+                "expression": "fache"
+              },
+              "b": {
+                "forme": "perso",
+                "couleur": "gris",
+                "x": 78,
+                "taille": 38,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "bulle",
+                "qui": "t",
+                "texte": "Focus !",
+                "duree": 1.2
+              },
+              {
+                "t": 1.0,
+                "action": "tir",
+                "de": "t",
+                "vers": "b",
+                "duree": 0.15
+              },
+              {
+                "t": 1.15,
+                "action": "impact",
+                "sur": "b"
+              },
+              {
+                "t": 1.3,
+                "action": "tombe",
+                "qui": "b"
+              },
+              {
+                "t": 1.6,
+                "action": "texte",
+                "x": 52,
+                "y": 44,
+                "texte": "ÉLIMINÉ",
+                "couleur": "accent3",
+                "duree": 1.6,
+                "taille": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Insulte ou *compliment* ?",
+      "items": [
+        "En partie fun : relou",
+        "En classé : normal",
+        "Souvent : de la jalousie"
+      ],
+      "icones": [
+        "croix",
+        "trophee",
+        "coeur"
+      ],
+      "voix": "Mais attention : en partie classée, tout le monde joue pour gagner, c'est normal. Et souvent, traiter quelqu'un de tryhard, c'est juste une excuse quand il est meilleur que toi."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu es *tryhard* ?",
+      "voix": "Et toi, tu es plutôt tryhard, ou joueur du dimanche ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Tryhard assumé",
+          "Joueur du dimanche",
+          "Je transpire grave",
+          "GG",
+          "Ça dépend du jeu"
+        ]
+      }
+    }
+  ]
+}
