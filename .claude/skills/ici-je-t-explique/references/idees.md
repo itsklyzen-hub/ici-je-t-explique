@@ -46,6 +46,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-11-29 | Les shaders qui compilent (technique), sans voix en attente du MP3 | `videos/2026-11-29_Shaders_sans_voix.mp4` |
 | 2026-11-30 | L'early access (business), sans voix en attente du MP3 | `videos/2026-11-30_Early_access_sans_voix.mp4` |
 | 2026-12-01 | C'est quoi un tryhard ? (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-01_Tryhard_sans_voix.mp4` |
+| 2026-12-02 | Le netcode : tué derrière un mur (technique), sans voix en attente du MP3 | `videos/2026-12-02_Netcode_sans_voix.mp4` |
 
 ---
 
@@ -54,7 +55,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**FPS : pourquoi 60 ce n'est pas pareil que 144 ?** : « Ton œil voit-il vraiment la différence ? »~~
 - **Le stuttering** : « Ton jeu tourne à 120 FPS mais saccade quand même ? Voilà pourquoi. »
 - ~~**La hitbox** : « Tu étais SÛR de l'avoir touché… »~~
-- **Le netcode / le rollback** : « Pourquoi tu te fais tuer derrière un mur ? »
+- ~~**Le netcode / le rollback** : « Pourquoi tu te fais tuer derrière un mur ? »~~
 - ~~**Le tick rate des serveurs** : « Le serveur ne te voit pas en continu. »~~
 - ~~**Les shaders qui compilent** : « Pourquoi ton jeu rame les 5 premières minutes ? »~~
 - ~~**Le DLSS / l'upscaling** : « Ta carte graphique triche… et c'est tant mieux. »~~

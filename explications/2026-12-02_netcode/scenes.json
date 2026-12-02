@@ -1,0 +1,201 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *netcode* expliqué",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Tué *derrière un mur* ?",
+      "voix": "Tu te mets à l'abri derrière un mur, tu es sûr d'être caché, et tu meurs quand même. Non, l'autre ne triche pas forcément. C'est le netcode.",
+      "illustration": {
+        "type": "alerte"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Chacun voit *le passé*",
+      "detail": "Le ping crée un petit décalage",
+      "voix": "En ligne, chaque info met un peu de temps à voyager. Du coup, ton adversaire te voit toujours avec un petit retard, là où tu étais juste avant.",
+      "illustration": {
+        "type": "icone",
+        "nom": "globe",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Le serveur *rembobine*",
+      "detail": "Pour juger chaque tir",
+      "voix": "Quand il tire, le serveur rembobine le temps pour voir ce que le tireur voyait à ce moment-là. Si tu étais dans son viseur sur son écran, le tir compte.",
+      "illustration": {
+        "type": "icone",
+        "nom": "serveur",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Deux écrans, *deux histoires*",
+      "voix": "Exemple : sur ton écran, tu es déjà derrière le mur. Sur le sien, tu es encore à découvert. Il tire, le serveur lui donne raison, et tu meurs à l'abri.",
+      "fenetres": [
+        {
+          "titre": "Ton écran",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 15,
+                "taille": 38,
+                "arme": true
+              },
+              "mur": {
+                "forme": "serveur",
+                "couleur": "gris",
+                "x": 70,
+                "y": 58,
+                "taille": 42
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 50,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 86,
+                "duree": 0.6
+              },
+              {
+                "t": 1.0,
+                "action": "tir",
+                "de": "ennemi",
+                "vers": "toi",
+                "duree": 0.15
+              },
+              {
+                "t": 1.2,
+                "action": "impact",
+                "sur": "toi"
+              },
+              {
+                "t": 1.35,
+                "action": "tombe",
+                "qui": "toi"
+              },
+              {
+                "t": 1.5,
+                "action": "texte",
+                "x": 50,
+                "y": 44,
+                "texte": "HEIN ?!",
+                "couleur": "accent3",
+                "duree": 1.8,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Son écran",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 15,
+                "taille": 38,
+                "arme": true
+              },
+              "mur": {
+                "forme": "serveur",
+                "couleur": "gris",
+                "x": 70,
+                "y": 58,
+                "taille": 42
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 50,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 86,
+                "duree": 1.6
+              },
+              {
+                "t": 1.0,
+                "action": "tir",
+                "de": "ennemi",
+                "vers": "toi",
+                "duree": 0.15
+              },
+              {
+                "t": 1.2,
+                "action": "impact",
+                "sur": "toi"
+              },
+              {
+                "t": 1.4,
+                "action": "texte",
+                "x": 50,
+                "y": 44,
+                "texte": "TOUCHÉ",
+                "couleur": "accent2",
+                "duree": 1.8,
+                "taille": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pourquoi *c'est comme ça*",
+      "items": [
+        "Sinon, il faudrait viser devant",
+        "Le tireur est un peu favorisé",
+        "Un bon ping limite le souci"
+      ],
+      "icones": [
+        "cible",
+        "eclair",
+        "wifi"
+      ],
+      "voix": "Sans ça, il faudrait viser devant les ennemis à cause du ping. Le prix à payer : celui qui tire est un peu favorisé. Avec un bon ping des deux côtés, ça arrive beaucoup moins."
+    },
+    {
+      "type": "fin",
+      "texte": "Ça t'est *déjà arrivé* ?",
+      "voix": "Et toi, tu t'es déjà fait tuer derrière un mur ? Raconte en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Tous les jours",
+          "Je croyais qu'il trichait",
+          "Le serveur me déteste",
+          "GG",
+          "Câble Ethernet obligatoire"
+        ]
+      }
+    }
+  ]
+}

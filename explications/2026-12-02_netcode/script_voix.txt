@@ -1,0 +1,11 @@
+Tu te mets à l'abri derrière un mur, tu es sûr d'être caché, et tu meurs quand même. Non, l'autre ne triche pas forcément. C'est le netcode.
+
+En ligne, chaque info met un peu de temps à voyager. Du coup, ton adversaire te voit toujours avec un petit retard, là où tu étais juste avant.
+
+Quand il tire, le serveur rembobine le temps pour voir ce que le tireur voyait à ce moment-là. Si tu étais dans son viseur sur son écran, le tir compte.
+
+Exemple : sur ton écran, tu es déjà derrière le mur. Sur le sien, tu es encore à découvert. Il tire, le serveur lui donne raison, et tu meurs à l'abri.
+
+Sans ça, il faudrait viser devant les ennemis à cause du ping. Le prix à payer : celui qui tire est un peu favorisé. Avec un bon ping des deux côtés, ça arrive beaucoup moins.
+
+Et toi, tu t'es déjà fait tuer derrière un mur ? Raconte en commentaire, et abonne-toi pour la suite.
