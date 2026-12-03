@@ -47,6 +47,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-11-30 | L'early access (business), sans voix en attente du MP3 | `videos/2026-11-30_Early_access_sans_voix.mp4` |
 | 2026-12-01 | C'est quoi un tryhard ? (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-01_Tryhard_sans_voix.mp4` |
 | 2026-12-02 | Le netcode : tué derrière un mur (technique), sans voix en attente du MP3 | `videos/2026-12-02_Netcode_sans_voix.mp4` |
+| 2026-12-03 | Les clips et la VOD (streaming), sans voix en attente du MP3 | `videos/2026-12-03_Clips_sans_voix.mp4` |
 
 ---
 
@@ -70,7 +71,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - **Le délai d'un stream** : « Pourquoi le streamer répond 5 secondes après ton message ? »
 - **L'algorithme de Twitch** : « Pourquoi les petits streams sont invisibles. »
 - ~~**Le setup d'un streamer** : « OBS, scènes, overlays : comment ça marche en 1 min. »~~
-- **Les clips et les VOD** : « Pourquoi ce clip a explosé et pas le live. »
+- ~~**Les clips et les VOD** : « Pourquoi ce clip a explosé et pas le live. »~~
 - ~~**Les drops Twitch** : « Pourquoi regarder un live te donne des items en jeu. »~~
 - ~~**Le subathon** : « Le stream qui ne s'arrête jamais tant qu'on s'abonne. »~~
 

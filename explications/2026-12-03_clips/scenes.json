@@ -1,0 +1,196 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Les *clips* et la VOD",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Le clip explose, *pas le live*",
+      "voix": "Un streamer fait trois heures de live devant cinquante personnes. Le lendemain, un extrait de quinze secondes fait des centaines de milliers de vues. Comment c'est possible ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "live",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Le clip = *un extrait*",
+      "detail": "Quelques secondes du live",
+      "voix": "Ce petit extrait, c'est un clip. Souvent, n'importe quel viewer peut en créer un en un clic, pendant le live, pour garder un moment drôle ou complètement fou.",
+      "illustration": {
+        "type": "icone",
+        "nom": "eclair",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "La VOD = *tout le live*",
+      "detail": "Le replay complet",
+      "voix": "La V.O.D., c'est l'inverse : le replay complet du live, souvent plusieurs heures. Parfait pour les fans, mais personne ne regarde trois heures d'un streamer qu'il ne connaît pas.",
+      "illustration": {
+        "type": "icone",
+        "nom": "horloge",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Un moment, *plein de vues*",
+      "voix": "Exemple : pendant le live, un viewer clippe un énorme fail. Le clip part sur les réseaux, il est partagé encore et encore, et des milliers de gens découvrent la chaîne.",
+      "fenetres": [
+        {
+          "titre": "Le live",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "s": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 45,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "saute",
+                "qui": "s",
+                "duree": 0.5,
+                "hauteur": 16
+              },
+              {
+                "t": 0.95,
+                "action": "tombe",
+                "qui": "s"
+              },
+              {
+                "t": 1.1,
+                "action": "flash"
+              },
+              {
+                "t": 1.2,
+                "action": "texte",
+                "x": 70,
+                "y": 42,
+                "texte": "CLIP !",
+                "couleur": "accent",
+                "duree": 2.0,
+                "taille": 13
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Sur les réseaux",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "p1": {
+                "forme": "personne",
+                "couleur": "accent2",
+                "x": 25,
+                "y": 62,
+                "taille": 16,
+                "visible": false
+              },
+              "p2": {
+                "forme": "personne",
+                "couleur": "accent2",
+                "x": 45,
+                "y": 62,
+                "taille": 16,
+                "visible": false
+              },
+              "p3": {
+                "forme": "personne",
+                "couleur": "accent2",
+                "x": 65,
+                "y": 62,
+                "taille": 16,
+                "visible": false
+              },
+              "c": {
+                "forme": "coeur",
+                "couleur": "accent3",
+                "x": 85,
+                "y": 60,
+                "taille": 18,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "compteur",
+                "x": 60,
+                "y": 42,
+                "de": 0,
+                "a": 100000,
+                "suffixe": " vues",
+                "duree": 1.8,
+                "couleur": "accent2",
+                "taille": 11
+              },
+              {
+                "t": 0.5,
+                "action": "apparait",
+                "qui": "p1"
+              },
+              {
+                "t": 0.8,
+                "action": "apparait",
+                "qui": "p2"
+              },
+              {
+                "t": 1.1,
+                "action": "apparait",
+                "qui": "p3"
+              },
+              {
+                "t": 1.5,
+                "action": "apparait",
+                "qui": "c"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pourquoi *ça marche*",
+      "items": [
+        "C'est court",
+        "Facile à partager",
+        "Que le meilleur"
+      ],
+      "icones": [
+        "chrono",
+        "fusee",
+        "etoile"
+      ],
+      "voix": "Le clip est court, facile à partager, et il ne garde que le meilleur. C'est pour ça que beaucoup de streamers grandissent grâce à leurs clips, plus que grâce à leurs lives."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton clip *préféré* ?",
+      "voix": "Et toi, c'est quoi le clip qui t'a fait découvrir un streamer ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Un fail légendaire",
+          "Un rage quit",
+          "Je clippe tout",
+          "GG",
+          "Le clip de mon pote"
+        ]
+      }
+    }
+  ]
+}
