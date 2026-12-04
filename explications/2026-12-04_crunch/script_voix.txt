@@ -1,0 +1,11 @@
+Un gros jeu sort, et il est plein de bugs. Souvent, derrière, il y a un mot que les développeurs connaissent bien : le crunch.
+
+Le crunch, ce sont des semaines, parfois des mois, d'heures supplémentaires imposées juste avant la sortie d'un jeu. Des journées à rallonge, les soirs et les week-ends.
+
+Dans une grande enquête de deux mille dix-neuf, environ quatre développeurs sur dix disaient avoir crunché au moins une fois dans l'année.
+
+Exemple : un développeur reposé repère le bug et le corrige. Le même, après des semaines de crunch, laisse passer l'erreur, et elle finit dans ton jeu.
+
+Ça arrive quand la date de sortie est bloquée, que le projet est trop ambitieux, ou que l'organisation est mauvaise. Et des études montrent que les jeux faits en crunch ont plus de bugs.
+
+Et toi, c'est quel jeu qui est sorti trop tôt, d'après toi ? Dis-le en commentaire, et abonne-toi pour la suite.
