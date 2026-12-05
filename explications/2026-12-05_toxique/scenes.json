@@ -1,0 +1,205 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi un joueur *toxique* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Le joueur *toxique*",
+      "voix": "Insultes dans le chat, rage, sabotage. Tu as forcément croisé un joueur toxique. Mais c'est quoi exactement, et comment réagir ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "bulle",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Toxique = *pourrit la partie*",
+      "detail": "Insultes, rage, sabotage",
+      "voix": "Un joueur toxique, c'est celui qui pourrit l'ambiance : il insulte, il accuse tout le monde, ou il sabote exprès la partie quand ça ne va pas comme il veut.",
+      "illustration": {
+        "type": "icone",
+        "nom": "croix",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "chiffre",
+      "valeur": 8,
+      "unite": "sur 10",
+      "texte": "Des joueurs déjà *harcelés*",
+      "voix": "Et c'est fréquent : dans une enquête américaine de deux mille vingt, environ huit joueurs en ligne sur dix disaient avoir déjà subi du harcèlement en jeu.",
+      "illustration": {
+        "type": "icone",
+        "nom": "personne",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Répondre ou *couper le son*",
+      "voix": "Exemple : un joueur t'insulte. Si tu réponds, ça dégénère, et toute l'équipe perd. Si tu le mutes et que tu le signales, tu restes concentré sur ta partie.",
+      "fenetres": [
+        {
+          "titre": "Tu réponds",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "tox": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 25,
+                "taille": 40,
+                "expression": "fache"
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 75,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "bulle",
+                "qui": "tox",
+                "texte": "Nul !",
+                "duree": 1.0
+              },
+              {
+                "t": 1.0,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "fache"
+              },
+              {
+                "t": 1.1,
+                "action": "bulle",
+                "qui": "toi",
+                "texte": "Toi-même !",
+                "duree": 1.0
+              },
+              {
+                "t": 1.4,
+                "action": "tremble",
+                "qui": "tox",
+                "duree": 1.0
+              },
+              {
+                "t": 1.4,
+                "action": "tremble",
+                "qui": "toi",
+                "duree": 1.0
+              },
+              {
+                "t": 2.2,
+                "action": "texte",
+                "x": 50,
+                "y": 44,
+                "texte": "DÉFAITE",
+                "couleur": "accent3",
+                "duree": 1.3,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Tu mutes",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "tox": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 25,
+                "taille": 40,
+                "expression": "fache"
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 75,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "bulle",
+                "qui": "tox",
+                "texte": "Nul !",
+                "duree": 1.0
+              },
+              {
+                "t": 1.2,
+                "action": "disparait",
+                "qui": "tox"
+              },
+              {
+                "t": 1.3,
+                "action": "texte",
+                "x": 40,
+                "y": 44,
+                "texte": "MUTE + SIGNALÉ",
+                "couleur": "accent2",
+                "duree": 2.0,
+                "taille": 11
+              },
+              {
+                "t": 1.5,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "content"
+              },
+              {
+                "t": 1.8,
+                "action": "saute",
+                "qui": "toi",
+                "duree": 0.5,
+                "hauteur": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Les bons *réflexes*",
+      "items": [
+        "Mute sans hésiter",
+        "Signale le joueur",
+        "Pause si ça pèse"
+      ],
+      "icones": [
+        "croix",
+        "alerte",
+        "coeur"
+      ],
+      "voix": "Les bons réflexes : coupe le son sans hésiter, signale le joueur, et si ça te pèse, fais une pause. Et toi, ne deviens pas le toxique de quelqu'un d'autre."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton pire *joueur toxique* ?",
+      "voix": "Et toi, c'est quoi le pire joueur toxique que tu as croisé ? Raconte en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Mute direct",
+          "Il a quitté en pleurant",
+          "Le chat vocal, l'enfer",
+          "GG",
+          "Signalé, bye"
+        ]
+      }
+    }
+  ]
+}

@@ -49,6 +49,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-02 | Le netcode : tué derrière un mur (technique), sans voix en attente du MP3 | `videos/2026-12-02_Netcode_sans_voix.mp4` |
 | 2026-12-03 | Les clips et la VOD (streaming), sans voix en attente du MP3 | `videos/2026-12-03_Clips_sans_voix.mp4` |
 | 2026-12-04 | Le crunch (business), sans voix en attente du MP3 | `videos/2026-12-04_Crunch_sans_voix.mp4` |
+| 2026-12-05 | Le joueur toxique (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-05_Toxique_sans_voix.mp4` |
 
 ---
 
@@ -99,7 +100,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**C'est quoi un speedrun ?** : « Finir un jeu en 5 minutes en passant à travers les murs. »~~
 - **Les glitches légendaires** : « Le bug qui est devenu une technique pro. »
 - ~~**Les easter eggs** : « Le premier secret caché dans un jeu vidéo. »~~
-- **Les mots du gaming** : « Noob, tryhard, toxic : les vraies définitions. » (série possible, un mot par vidéo ; ~~noob~~ fait le 2026-11-28, ~~tryhard~~ le 2026-12-01)
+- **Les mots du gaming** : « Noob, tryhard, toxic : les vraies définitions. » (série possible, un mot par vidéo ; ~~noob~~ fait le 2026-11-28, ~~tryhard~~ le 2026-12-01, ~~toxic~~ le 2026-12-05)
 - ~~**Pourquoi les jeux ont des « boss »** : « D'où vient l'idée du gros méchant de fin de niveau ? »~~
 - ~~**La rétrocompatibilité** : « Pourquoi tes vieux jeux ne marchent plus. »~~
 
