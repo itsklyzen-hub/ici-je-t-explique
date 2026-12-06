@@ -50,6 +50,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-03 | Les clips et la VOD (streaming), sans voix en attente du MP3 | `videos/2026-12-03_Clips_sans_voix.mp4` |
 | 2026-12-04 | Le crunch (business), sans voix en attente du MP3 | `videos/2026-12-04_Crunch_sans_voix.mp4` |
 | 2026-12-05 | Le joueur toxique (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-05_Toxique_sans_voix.mp4` |
+| 2026-12-06 | Le SSD et les chargements (technique), sans voix en attente du MP3 | `videos/2026-12-06_SSD_sans_voix.mp4` |
 
 ---
 
@@ -63,7 +64,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**Les shaders qui compilent** : « Pourquoi ton jeu rame les 5 premières minutes ? »~~
 - ~~**Le DLSS / l'upscaling** : « Ta carte graphique triche… et c'est tant mieux. »~~
 - ~~**Le V-Sync et le tearing** : « Ton écran se déchire en deux ? »~~
-- **Le SSD et les chargements** : « Pourquoi plus aucun jeu ne charge comme sur PS2. »
+- ~~**Le SSD et les chargements** : « Pourquoi plus aucun jeu ne charge comme sur PS2. »~~
 
 ## 2. Streaming et Twitch : « l'envers du décor »
 - **Comment un streamer gagne de l'argent** : « Un sub à 4 €, il en touche combien ? » (subs, bits, pubs, sponsors : versus ou liste)

@@ -1,0 +1,11 @@
+Avant, tu attendais devant des écrans de chargement interminables. Aujourd'hui, sur les consoles récentes, ça charge en quelques secondes. Pourquoi ? Grâce au S.S.D.
+
+Avant, les jeux étaient lus sur un disque dur : un disque qui tourne, avec une petite tête qui se déplace pour aller chercher chaque donnée. C'est mécanique, donc lent.
+
+Le S.S.D., lui, n'a aucune pièce qui bouge. C'est de la mémoire électronique, comme une énorme clé U.S.B. ultra rapide : il trouve les données presque tout de suite.
+
+Exemple : tu lances ta partie. Avec un disque dur, la barre de chargement avance doucement. Avec un S.S.D., tu es déjà en jeu pendant que l'autre attend encore.
+
+Et ça ne change pas que l'attente : les développeurs peuvent créer des mondes plus grands et plus détaillés, avec beaucoup moins d'astuces pour cacher les chargements.
+
+Et toi, tes jeux sont installés sur un S.S.D., ou tu attends encore les chargements ? Dis-le en commentaire, et abonne-toi pour la suite.
