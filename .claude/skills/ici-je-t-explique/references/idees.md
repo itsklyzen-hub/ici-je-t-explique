@@ -51,6 +51,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-04 | Le crunch (business), sans voix en attente du MP3 | `videos/2026-12-04_Crunch_sans_voix.mp4` |
 | 2026-12-05 | Le joueur toxique (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-05_Toxique_sans_voix.mp4` |
 | 2026-12-06 | Le SSD et les chargements (technique), sans voix en attente du MP3 | `videos/2026-12-06_SSD_sans_voix.mp4` |
+| 2026-12-07 | Comment un streamer gagne de l'argent (streaming) | `videos/2026-12-07_Revenus_streamer.mp4` |
 
 ---
 
@@ -67,7 +68,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**Le SSD et les chargements** : « Pourquoi plus aucun jeu ne charge comme sur PS2. »~~
 
 ## 2. Streaming et Twitch : « l'envers du décor »
-- **Comment un streamer gagne de l'argent** : « Un sub à 4 €, il en touche combien ? » (subs, bits, pubs, sponsors : versus ou liste)
+- ~~**Comment un streamer gagne de l'argent**~~ : « Un sub à 4 €, il en touche combien ? » (subs, bits, pubs, sponsors : versus ou liste)
 - ~~**C'est quoi un raid ?** : « 2 000 personnes débarquent d'un coup dans ton chat. »~~
 - ~~**Le bitrate** : « Pourquoi ton live est flou quand ça bouge ? »~~
 - **Affilié ou partenaire Twitch** : « Les vraies conditions pour être payé. »

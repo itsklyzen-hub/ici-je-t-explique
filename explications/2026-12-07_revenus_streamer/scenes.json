@@ -1,0 +1,218 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "L'argent des *streamers*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Un streamer, *ça gagne comment* ?",
+      "voix": "Un streamer joue toute la journée et en vit. Mais l'argent, il vient d'où exactement ? En fait, il y a plusieurs sources.",
+      "illustration": {
+        "type": "pieces"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Les *abonnements*",
+      "detail": "Partagés avec la plateforme",
+      "voix": "D'abord, les abonnements : chaque mois, des viewers payent pour soutenir la chaîne. Mais attention, la plateforme garde une partie de chaque abonnement.",
+      "illustration": {
+        "type": "icone",
+        "nom": "etoile",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Dons, *bits* et pubs",
+      "detail": "Chaque viewer peut aider",
+      "voix": "Ensuite, les dons et les bits, ces petites pièces virtuelles qu'on envoie dans le chat. Et les pubs, qui rapportent un peu à chaque fois qu'elles passent pendant le live.",
+      "illustration": {
+        "type": "icone",
+        "nom": "coeur",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Où va *ton argent* ?",
+      "voix": "Exemple : un viewer paye son abonnement. L'argent passe par la plateforme, qui en garde une partie, et le reste arrive chez le streamer. Un sponsor, lui, paye souvent le streamer directement.",
+      "fenetres": [
+        {
+          "titre": "Abonnement",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "viewer": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 14,
+                "taille": 38
+              },
+              "plateforme": {
+                "forme": "live",
+                "x": 50,
+                "y": 56,
+                "taille": 30
+              },
+              "streamer": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 86,
+                "taille": 38,
+                "regard": "gauche"
+              },
+              "piece": {
+                "forme": "piece",
+                "x": 24,
+                "y": 52,
+                "taille": 24,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "apparait",
+                "qui": "piece"
+              },
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "piece",
+                "x": 50,
+                "y": 44,
+                "duree": 0.7
+              },
+              {
+                "t": 1.2,
+                "action": "grandit",
+                "qui": "piece",
+                "echelle": 0.6,
+                "duree": 0.3
+              },
+              {
+                "t": 1.2,
+                "action": "texte",
+                "x": 50,
+                "y": 34,
+                "texte": "PART PLATEFORME",
+                "couleur": "gris",
+                "duree": 1.2,
+                "taille": 9
+              },
+              {
+                "t": 1.6,
+                "action": "deplace",
+                "qui": "piece",
+                "x": 76,
+                "y": 52,
+                "duree": 0.7
+              },
+              {
+                "t": 2.4,
+                "action": "saute",
+                "qui": "streamer",
+                "duree": 0.4,
+                "hauteur": 10
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Sponsor",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "marque": {
+                "forme": "trophee",
+                "x": 18,
+                "y": 56,
+                "taille": 28
+              },
+              "streamer": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 86,
+                "taille": 38,
+                "regard": "gauche"
+              },
+              "billet": {
+                "forme": "billet",
+                "x": 28,
+                "y": 52,
+                "taille": 26,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "apparait",
+                "qui": "billet"
+              },
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "billet",
+                "x": 74,
+                "y": 52,
+                "duree": 1.2
+              },
+              {
+                "t": 1.7,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "SPONSOR",
+                "couleur": "accent",
+                "duree": 1.7,
+                "taille": 12
+              },
+              {
+                "t": 1.8,
+                "action": "expression",
+                "qui": "streamer",
+                "expression": "content"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Ses sources *d'argent*",
+      "items": [
+        "Abonnements et bits",
+        "Dons et pubs",
+        "Sponsors et merch"
+      ],
+      "icones": [
+        "piece",
+        "coeur",
+        "billet"
+      ],
+      "voix": "Et pour les plus gros, il y a les sponsors, des marques qui payent pour apparaître en live, et la vente de produits dérivés. Bref, un vrai petit business."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as *déjà sub* ?",
+      "voix": "Et toi, tu t'es déjà abonné à un streamer ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Sub depuis deux ans",
+          "Que des bits",
+          "Je regarde les pubs",
+          "GG",
+          "Prime sub gratuit"
+        ]
+      }
+    }
+  ]
+}
