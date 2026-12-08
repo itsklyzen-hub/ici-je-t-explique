@@ -52,6 +52,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-05 | Le joueur toxique (culture, mots du gaming), sans voix en attente du MP3 | `videos/2026-12-05_Toxique_sans_voix.mp4` |
 | 2026-12-06 | Le SSD et les chargements (technique), sans voix en attente du MP3 | `videos/2026-12-06_SSD_sans_voix.mp4` |
 | 2026-12-07 | Comment un streamer gagne de l'argent (streaming) | `videos/2026-12-07_Revenus_streamer.mp4` |
+| 2026-12-08 | La fatigue des yeux devant l'écran (santé) | `videos/2026-12-08_Fatigue_yeux.mp4` |
 
 ---
 

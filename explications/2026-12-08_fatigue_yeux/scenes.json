@@ -1,0 +1,189 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Tes *yeux* de gamer",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Tes yeux *piquent* après une session ?",
+      "voix": "Après quelques heures de jeu, tes yeux piquent, ils sont secs, et ta vue se brouille un peu ? C'est la fatigue visuelle, et c'est très courant.",
+      "illustration": {
+        "type": "icone",
+        "nom": "oeil",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Devant l'écran, *tu clignes moins*",
+      "detail": "Parfois deux fois moins",
+      "voix": "La raison principale : devant un écran, tu clignes beaucoup moins des yeux, parfois deux fois moins que d'habitude. Résultat, tes yeux s'assèchent.",
+      "illustration": {
+        "type": "icone",
+        "nom": "oeil",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Toujours *la même distance*",
+      "detail": "Les muscles de l'œil fatiguent",
+      "voix": "En plus, tu regardes toujours à la même distance, pendant des heures. Les petits muscles qui font la mise au point finissent par fatiguer.",
+      "illustration": {
+        "type": "icone",
+        "nom": "ecran",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "La règle *20-20-20*",
+      "voix": "Exemple avec la règle vingt, vingt, vingt : toutes les vingt minutes, tu lèves les yeux et tu regardes au loin, à environ six mètres, pendant vingt secondes. Et tes yeux se reposent.",
+      "fenetres": [
+        {
+          "titre": "Sans pause",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 40
+              },
+              "ecran": {
+                "forme": "ecran",
+                "x": 72,
+                "y": 56,
+                "taille": 24
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "compteur",
+                "x": 60,
+                "y": 32,
+                "de": 0,
+                "a": 3,
+                "suffixe": " h",
+                "duree": 1.4,
+                "couleur": "accent3",
+                "taille": 12
+              },
+              {
+                "t": 1.6,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "fache"
+              },
+              {
+                "t": 1.8,
+                "action": "bulle",
+                "qui": "toi",
+                "texte": "Ça pique...",
+                "duree": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Avec pause",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 40
+              },
+              "ecran": {
+                "forme": "ecran",
+                "x": 72,
+                "y": 56,
+                "taille": 24
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "compteur",
+                "x": 60,
+                "y": 32,
+                "de": 0,
+                "a": 20,
+                "suffixe": " min",
+                "duree": 1.0,
+                "couleur": "accent2",
+                "taille": 12
+              },
+              {
+                "t": 1.4,
+                "action": "regarde",
+                "qui": "toi",
+                "vers": "gauche"
+              },
+              {
+                "t": 1.5,
+                "action": "texte",
+                "x": 14,
+                "y": 44,
+                "texte": "20 s",
+                "couleur": "accent",
+                "duree": 1.6,
+                "taille": 12
+              },
+              {
+                "t": 1.6,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "content"
+              },
+              {
+                "t": 3.1,
+                "action": "regarde",
+                "qui": "toi",
+                "vers": "droite"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Les bons *réflexes*",
+      "items": [
+        "Pense à cligner",
+        "Écran à un bras de toi",
+        "Pause toutes les 20 min"
+      ],
+      "icones": [
+        "oeil",
+        "ecran",
+        "chrono"
+      ],
+      "voix": "Pense aussi à cligner des yeux exprès, et place ton écran à peu près à une longueur de bras. Et si la gêne dure, va voir un ophtalmo."
+    },
+    {
+      "type": "fin",
+      "texte": "Tes yeux *tiennent* combien ?",
+      "voix": "Et toi, au bout de combien de temps tes yeux commencent à fatiguer ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Deux heures max",
+          "Jamais de souci",
+          "Je cligne plus du tout",
+          "GG",
+          "Je teste la règle"
+        ]
+      }
+    }
+  ]
+}
