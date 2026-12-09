@@ -53,6 +53,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-06 | Le SSD et les chargements (technique), sans voix en attente du MP3 | `videos/2026-12-06_SSD_sans_voix.mp4` |
 | 2026-12-07 | Comment un streamer gagne de l'argent (streaming) | `videos/2026-12-07_Revenus_streamer.mp4` |
 | 2026-12-08 | La fatigue des yeux devant l'écran (santé) | `videos/2026-12-08_Fatigue_yeux.mp4` |
+| 2026-12-09 | Le glitch devenu technique : le combo (culture) | `videos/2026-12-09_Glitch_combo.mp4` |
 
 ---
 
@@ -101,7 +102,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 ## 5. Culture gaming : « ça vient d'où ? »
 - ~~**Pourquoi on dit « GG »** : « Et pourquoi c'est parfois une insulte. »~~
 - ~~**C'est quoi un speedrun ?** : « Finir un jeu en 5 minutes en passant à travers les murs. »~~
-- **Les glitches légendaires** : « Le bug qui est devenu une technique pro. »
+- ~~**Les glitches légendaires**~~ : « Le bug qui est devenu une technique pro. »
 - ~~**Les easter eggs** : « Le premier secret caché dans un jeu vidéo. »~~
 - **Les mots du gaming** : « Noob, tryhard, toxic : les vraies définitions. » (série possible, un mot par vidéo ; ~~noob~~ fait le 2026-11-28, ~~tryhard~~ le 2026-12-01, ~~toxic~~ le 2026-12-05)
 - ~~**Pourquoi les jeux ont des « boss »** : « D'où vient l'idée du gros méchant de fin de niveau ? »~~
