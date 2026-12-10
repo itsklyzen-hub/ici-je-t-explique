@@ -1,0 +1,182 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi un *caster* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "La voix *des matchs esport*",
+      "voix": "Pendant un match d'esport, il y a des voix qui s'emballent à chaque action. Ce sont les casters. Mais qu'est-ce qu'ils font, exactement ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "micro",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Caster = *commentateur*",
+      "detail": "Diminutif de shoutcaster",
+      "voix": "Caster, c'est le diminutif de shoutcaster. Le mot viendrait de Shoutcast, un vieux logiciel de radio sur internet. Aujourd'hui, ça veut juste dire commentateur esport.",
+      "illustration": {
+        "type": "icone",
+        "nom": "globe",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Souvent, *ils sont deux*",
+      "detail": "L'action et l'analyse",
+      "voix": "Souvent, ils travaillent en duo. Le premier raconte l'action en direct, coup par coup. Le second explique la stratégie, et pourquoi une équipe joue comme ça.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "personne",
+          "micro",
+          "personne"
+        ],
+        "liens": "plus"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Une action, *deux voix*",
+      "voix": "Exemple : un joueur élimine un adversaire au dernier moment. Le premier caster crie l'action à fond. Juste après, le second explique comment il avait préparé son coup.",
+      "fenetres": [
+        {
+          "titre": "L'action",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 24,
+                "taille": 40,
+                "arme": true
+              },
+              "adv": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 78,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "tir",
+                "de": "toi",
+                "vers": "adv",
+                "duree": 0.15
+              },
+              {
+                "t": 0.55,
+                "action": "impact",
+                "sur": "adv"
+              },
+              {
+                "t": 0.7,
+                "action": "tombe",
+                "qui": "adv"
+              },
+              {
+                "t": 0.9,
+                "action": "texte",
+                "x": 50,
+                "y": 42,
+                "texte": "INCROYABLE !",
+                "couleur": "accent",
+                "duree": 2.2,
+                "taille": 13
+              }
+            ]
+          }
+        },
+        {
+          "titre": "L'analyse",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "caster": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 40
+              },
+              "micro": {
+                "forme": "micro",
+                "x": 48,
+                "y": 58,
+                "taille": 22
+              },
+              "cible": {
+                "forme": "cible",
+                "x": 76,
+                "y": 56,
+                "taille": 22,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "bulle",
+                "qui": "caster",
+                "texte": "Il avait tout prévu",
+                "duree": 2.4
+              },
+              {
+                "t": 0.9,
+                "action": "apparait",
+                "qui": "cible"
+              },
+              {
+                "t": 1.2,
+                "action": "expression",
+                "qui": "caster",
+                "expression": "content"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Un bon *caster*",
+      "items": [
+        "Connaît le jeu par cœur",
+        "Réagit très vite",
+        "Rend le match clair"
+      ],
+      "icones": [
+        "cerveau",
+        "eclair",
+        "micro"
+      ],
+      "voix": "Pour être bon, il faut connaître le jeu par cœur, réagir en une fraction de seconde, et rendre le match clair, même pour ceux qui ne jouent pas."
+    },
+    {
+      "type": "fin",
+      "texte": "Action ou *analyse* ?",
+      "voix": "Et toi, tu préfères le caster qui crie, ou celui qui analyse ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Celui qui crie",
+          "L'analyse, toujours",
+          "Les deux ensemble",
+          "GG",
+          "Je veux devenir caster"
+        ]
+      }
+    }
+  ]
+}
