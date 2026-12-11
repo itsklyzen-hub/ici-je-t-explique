@@ -1,0 +1,161 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi le *stuttering* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "120 FPS, *et ça saccade* ?",
+      "voix": "Ton compteur affiche cent vingt images par seconde, et pourtant ton jeu saccade. Comment c'est possible ? Le problème, ce n'est pas le nombre d'images.",
+      "illustration": {
+        "type": "icone",
+        "nom": "ecran",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Ce qui compte : *la régularité*",
+      "detail": "Le temps entre chaque image",
+      "voix": "Ce qui compte, c'est le temps entre chaque image, qu'on appelle le frame time. À cent vingt images par seconde, une image devrait arriver environ toutes les huit millisecondes.",
+      "illustration": {
+        "type": "chrono"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Une image en retard = *saccade*",
+      "detail": "Même si la moyenne est bonne",
+      "voix": "Si une seule image met d'un coup trente millisecondes à arriver, ton œil le voit tout de suite. La moyenne reste haute, mais tu sens un à-coup.",
+      "illustration": {
+        "type": "alerte"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Même moyenne, *pas le même ressenti*",
+      "voix": "Exemple : deux jeux tournent en moyenne à cent vingt images par seconde. Dans l'un, les images arrivent bien régulièrement. Dans l'autre, certaines arrivent en retard, et ton perso se met à sauter.",
+      "fenetres": [
+        {
+          "titre": "Régulier",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 85,
+                "duree": 2.4
+              },
+              {
+                "t": 2.3,
+                "action": "texte",
+                "x": 50,
+                "y": 42,
+                "texte": "FLUIDE",
+                "couleur": "accent2",
+                "duree": 1.3,
+                "taille": 15
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Irrégulier",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 15,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 35,
+                "duree": 0.7
+              },
+              {
+                "t": 1.0,
+                "action": "teleporte",
+                "qui": "toi",
+                "x": 58
+              },
+              {
+                "t": 1.5,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 66,
+                "duree": 0.4
+              },
+              {
+                "t": 1.9,
+                "action": "teleporte",
+                "qui": "toi",
+                "x": 85
+              },
+              {
+                "t": 2.1,
+                "action": "texte",
+                "x": 50,
+                "y": 42,
+                "texte": "SACCADE",
+                "couleur": "accent3",
+                "duree": 1.4,
+                "taille": 15
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Les causes *fréquentes*",
+      "items": [
+        "Shaders qui compilent",
+        "Processeur à fond",
+        "Pilotes pas à jour"
+      ],
+      "icones": [
+        "gpu",
+        "pc",
+        "telechargement"
+      ],
+      "voix": "Les causes les plus fréquentes : des shaders qui compilent, un processeur qui sature, ou des pilotes pas à jour. Limiter tes images par seconde aide souvent à stabiliser tout ça."
+    },
+    {
+      "type": "fin",
+      "texte": "Quel jeu *saccade* chez toi ?",
+      "voix": "Et toi, c'est quel jeu qui saccade chez toi malgré de bonnes performances ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Tous les jeux récents",
+          "FPS bloqués, problème réglé",
+          "Mon PC est fatigué",
+          "GG",
+          "Je regarde mes frame times"
+        ]
+      }
+    }
+  ]
+}

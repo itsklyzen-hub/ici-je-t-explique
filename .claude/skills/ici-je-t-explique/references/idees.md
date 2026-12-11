@@ -55,13 +55,14 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-08 | La fatigue des yeux devant l'écran (santé) | `videos/2026-12-08_Fatigue_yeux.mp4` |
 | 2026-12-09 | Le glitch devenu technique : le combo (culture) | `videos/2026-12-09_Glitch_combo.mp4` |
 | 2026-12-10 | C'est quoi un caster ? (esport) | `videos/2026-12-10_Caster.mp4` |
+| 2026-12-11 | Le stuttering (technique) | `videos/2026-12-11_Stuttering.mp4` |
 
 ---
 
 ## 1. Technique : « pourquoi mon jeu fait ça ? »
 - **C'est quoi le ping ?** : « Pourquoi tu lagues alors que ta connexion est rapide ? » (exemple : `exemples/ping.json`)
 - ~~**FPS : pourquoi 60 ce n'est pas pareil que 144 ?** : « Ton œil voit-il vraiment la différence ? »~~
-- **Le stuttering** : « Ton jeu tourne à 120 FPS mais saccade quand même ? Voilà pourquoi. »
+- ~~**Le stuttering**~~ : « Ton jeu tourne à 120 FPS mais saccade quand même ? Voilà pourquoi. »
 - ~~**La hitbox** : « Tu étais SÛR de l'avoir touché… »~~
 - ~~**Le netcode / le rollback** : « Pourquoi tu te fais tuer derrière un mur ? »~~
 - ~~**Le tick rate des serveurs** : « Le serveur ne te voit pas en continu. »~~

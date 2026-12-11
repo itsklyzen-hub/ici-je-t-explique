@@ -1,0 +1,11 @@
+Ton compteur affiche cent vingt images par seconde, et pourtant ton jeu saccade. Comment c'est possible ? Le problème, ce n'est pas le nombre d'images.
+
+Ce qui compte, c'est le temps entre chaque image, qu'on appelle le frame time. À cent vingt images par seconde, une image devrait arriver environ toutes les huit millisecondes.
+
+Si une seule image met d'un coup trente millisecondes à arriver, ton œil le voit tout de suite. La moyenne reste haute, mais tu sens un à-coup.
+
+Exemple : deux jeux tournent en moyenne à cent vingt images par seconde. Dans l'un, les images arrivent bien régulièrement. Dans l'autre, certaines arrivent en retard, et ton perso se met à sauter.
+
+Les causes les plus fréquentes : des shaders qui compilent, un processeur qui sature, ou des pilotes pas à jour. Limiter tes images par seconde aide souvent à stabiliser tout ça.
+
+Et toi, c'est quel jeu qui saccade chez toi malgré de bonnes performances ? Dis-le en commentaire, et abonne-toi pour la suite.
