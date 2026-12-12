@@ -1,0 +1,247 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *prix* d'un jeu",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Où va *ton argent* ?",
+      "voix": "Tu payes un jeu soixante-dix euros. Mais sur cette somme, combien arrive vraiment aux gens qui l'ont fabriqué ? Moins que tu ne le penses.",
+      "illustration": {
+        "type": "pieces"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "D'abord, *les taxes*",
+      "detail": "En France, la TVA",
+      "voix": "D'abord, les taxes. En France, la T.V.A. représente environ un sixième du prix que tu payes. Ça part directement à l'État.",
+      "illustration": {
+        "type": "icone",
+        "nom": "billet",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Puis, *la boutique*",
+      "detail": "Souvent autour de 30 %",
+      "voix": "Ensuite, la boutique qui te vend le jeu, en magasin ou en ligne, garde sa part. Sur beaucoup de plateformes en ligne, c'est autour de trente pour cent.",
+      "illustration": {
+        "type": "icone",
+        "nom": "telechargement",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Le trajet *de ton billet*",
+      "voix": "Exemple : ton billet part de chez toi. Une part s'arrête aux impôts, une autre à la boutique, et ce qui reste arrive enfin chez l'éditeur et le studio.",
+      "fenetres": [
+        {
+          "titre": "Le trajet",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 10,
+                "taille": 34
+              },
+              "studio": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 90,
+                "taille": 34,
+                "regard": "gauche"
+              },
+              "billet": {
+                "forme": "billet",
+                "x": 20,
+                "y": 54,
+                "taille": 24,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "apparait",
+                "qui": "billet"
+              },
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "billet",
+                "x": 38,
+                "duree": 0.6
+              },
+              {
+                "t": 0.9,
+                "action": "grandit",
+                "qui": "billet",
+                "echelle": 0.8,
+                "duree": 0.2
+              },
+              {
+                "t": 0.9,
+                "action": "texte",
+                "x": 38,
+                "y": 38,
+                "texte": "TVA",
+                "couleur": "blanc",
+                "duree": 2.4,
+                "taille": 10
+              },
+              {
+                "t": 1.2,
+                "action": "deplace",
+                "qui": "billet",
+                "x": 60,
+                "duree": 0.6
+              },
+              {
+                "t": 1.8,
+                "action": "grandit",
+                "qui": "billet",
+                "echelle": 0.55,
+                "duree": 0.2
+              },
+              {
+                "t": 1.8,
+                "action": "texte",
+                "x": 62,
+                "y": 38,
+                "texte": "BOUTIQUE",
+                "couleur": "blanc",
+                "duree": 1.5,
+                "taille": 10
+              },
+              {
+                "t": 2.1,
+                "action": "deplace",
+                "qui": "billet",
+                "x": 80,
+                "duree": 0.6
+              },
+              {
+                "t": 2.8,
+                "action": "saute",
+                "qui": "studio",
+                "duree": 0.4,
+                "hauteur": 8
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Le studio",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "p1": {
+                "forme": "personne",
+                "couleur": "accent3",
+                "x": 25,
+                "y": 58,
+                "taille": 16,
+                "visible": false
+              },
+              "p2": {
+                "forme": "personne",
+                "couleur": "accent3",
+                "x": 42,
+                "y": 58,
+                "taille": 16,
+                "visible": false
+              },
+              "f": {
+                "forme": "fusee",
+                "couleur": "accent",
+                "x": 60,
+                "y": 58,
+                "taille": 18,
+                "visible": false
+              },
+              "h": {
+                "forme": "horloge",
+                "couleur": "accent2",
+                "x": 78,
+                "y": 58,
+                "taille": 18,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "apparait",
+                "qui": "p1"
+              },
+              {
+                "t": 0.6,
+                "action": "apparait",
+                "qui": "p2"
+              },
+              {
+                "t": 1.0,
+                "action": "apparait",
+                "qui": "f"
+              },
+              {
+                "t": 1.4,
+                "action": "apparait",
+                "qui": "h"
+              },
+              {
+                "t": 1.8,
+                "action": "texte",
+                "x": 52,
+                "y": 38,
+                "texte": "SALAIRES, PUB, TEMPS",
+                "couleur": "accent3",
+                "duree": 1.7,
+                "taille": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Ce qui *reste* paye",
+      "items": [
+        "Les salaires de l'équipe",
+        "La pub du jeu",
+        "Des années de travail"
+      ],
+      "icones": [
+        "personne",
+        "fusee",
+        "horloge"
+      ],
+      "voix": "Avec ce qui reste, l'éditeur et le studio payent des centaines de salaires, la publicité, et souvent plusieurs années de développement. Voilà pourquoi les gros jeux coûtent si cher."
+    },
+    {
+      "type": "fin",
+      "texte": "Le *juste prix* d'un jeu ?",
+      "voix": "Et toi, c'est quoi le juste prix pour un jeu, d'après toi ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Quarante euros max",
+          "J'attends les soldes",
+          "Ça dépend du jeu",
+          "GG",
+          "Les indés, ça suffit"
+        ]
+      }
+    }
+  ]
+}

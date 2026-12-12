@@ -56,6 +56,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-09 | Le glitch devenu technique : le combo (culture) | `videos/2026-12-09_Glitch_combo.mp4` |
 | 2026-12-10 | C'est quoi un caster ? (esport) | `videos/2026-12-10_Caster.mp4` |
 | 2026-12-11 | Le stuttering (technique) | `videos/2026-12-11_Stuttering.mp4` |
+| 2026-12-12 | Le prix d'un jeu : où va ton argent (business) | `videos/2026-12-12_Prix_jeu.mp4` |
 
 ---
 
@@ -84,7 +85,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**Le subathon** : « Le stream qui ne s'arrête jamais tant qu'on s'abonne. »~~
 
 ## 3. Business du jeu vidéo : « pourquoi c'est si cher ? »
-- **Pourquoi un jeu coûte 80 €** : « Où va vraiment ton argent ? »
+- ~~**Pourquoi un jeu coûte 80 €**~~ : « Où va vraiment ton argent ? »
 - ~~**Les jeux free-to-play** : « Gratuit… mais comment ils gagnent des milliards ? »~~
 - ~~**Les loot boxes** : « Pourquoi c'est interdit dans certains pays ? »~~
 - ~~**Le battle pass** : « Pourquoi tu te sens obligé de le finir. »~~
