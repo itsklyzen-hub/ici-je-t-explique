@@ -1,0 +1,206 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi un *modo* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Les gardiens *du chat*",
+      "voix": "Dans un live, le chat peut vite partir en vrille. Heureusement, il y a des gardiens : les modérateurs, qu'on appelle souvent les modos.",
+      "illustration": {
+        "type": "icone",
+        "nom": "bulle",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un modo = *un viewer de confiance*",
+      "detail": "Choisi par le streamer",
+      "voix": "Un modo, c'est souvent un viewer de confiance, choisi par le streamer. La plupart du temps, il est bénévole : il fait ça pour aider la communauté.",
+      "illustration": {
+        "type": "icone",
+        "nom": "personne",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Ses *pouvoirs*",
+      "detail": "Supprimer, exclure, bannir",
+      "voix": "Il peut supprimer un message, exclure quelqu'un du chat pendant quelques minutes, ce qu'on appelle un timeout, ou carrément le bannir.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Un troll *débarque*",
+      "voix": "Exemple : un troll débarque et spamme des insultes. Le modo supprime ses messages, lui met un timeout, et s'il recommence, c'est le ban. Le live continue tranquille.",
+      "fenetres": [
+        {
+          "titre": "Sans modo",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "troll": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 25,
+                "taille": 40,
+                "expression": "fache"
+              },
+              "streamer": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 78,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "bulle",
+                "qui": "troll",
+                "texte": "!!!",
+                "duree": 0.8
+              },
+              {
+                "t": 1.2,
+                "action": "bulle",
+                "qui": "troll",
+                "texte": "#@!",
+                "duree": 0.8
+              },
+              {
+                "t": 1.4,
+                "action": "expression",
+                "qui": "streamer",
+                "expression": "fache"
+              },
+              {
+                "t": 1.5,
+                "action": "tremble",
+                "qui": "streamer",
+                "duree": 1.2
+              },
+              {
+                "t": 2.1,
+                "action": "bulle",
+                "qui": "troll",
+                "texte": "!!!",
+                "duree": 1.2
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Avec modo",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "troll": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 25,
+                "taille": 40,
+                "expression": "fache"
+              },
+              "modo": {
+                "forme": "perso",
+                "couleur": "accent",
+                "x": 50,
+                "taille": 40,
+                "visible": false,
+                "regard": "gauche"
+              },
+              "streamer": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 78,
+                "taille": 40,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "bulle",
+                "qui": "troll",
+                "texte": "!!!",
+                "duree": 0.8
+              },
+              {
+                "t": 1.0,
+                "action": "apparait",
+                "qui": "modo"
+              },
+              {
+                "t": 1.4,
+                "action": "flash"
+              },
+              {
+                "t": 1.45,
+                "action": "disparait",
+                "qui": "troll"
+              },
+              {
+                "t": 1.5,
+                "action": "texte",
+                "x": 30,
+                "y": 42,
+                "texte": "BANNI",
+                "couleur": "accent",
+                "duree": 2.0,
+                "taille": 13
+              },
+              {
+                "t": 1.8,
+                "action": "expression",
+                "qui": "streamer",
+                "expression": "content"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Avec l'aide *des robots*",
+      "items": [
+        "Bloquent les gros mots",
+        "Freinent le spam",
+        "L'humain décide"
+      ],
+      "icones": [
+        "croix",
+        "alerte",
+        "check"
+      ],
+      "voix": "Les modos sont aussi aidés par des outils automatiques, qui bloquent les gros mots et freinent le spam. Mais c'est toujours un humain qui tranche les cas compliqués."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu es *déjà modo* ?",
+      "voix": "Et toi, tu es modo sur une chaîne, ou tu aimerais l'être ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Modo depuis un an",
+          "Merci les modos",
+          "Je veux le badge",
+          "GG",
+          "Ban hammer prêt"
+        ]
+      }
+    }
+  ]
+}

@@ -57,6 +57,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-10 | C'est quoi un caster ? (esport) | `videos/2026-12-10_Caster.mp4` |
 | 2026-12-11 | Le stuttering (technique) | `videos/2026-12-11_Stuttering.mp4` |
 | 2026-12-12 | Le prix d'un jeu : où va ton argent (business) | `videos/2026-12-12_Prix_jeu.mp4` |
+| 2026-12-13 | Les modérateurs du chat (streaming) | `videos/2026-12-13_Moderateurs.mp4` |
 
 ---
 

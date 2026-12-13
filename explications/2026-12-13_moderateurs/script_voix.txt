@@ -1,0 +1,11 @@
+Dans un live, le chat peut vite partir en vrille. Heureusement, il y a des gardiens : les modérateurs, qu'on appelle souvent les modos.
+
+Un modo, c'est souvent un viewer de confiance, choisi par le streamer. La plupart du temps, il est bénévole : il fait ça pour aider la communauté.
+
+Il peut supprimer un message, exclure quelqu'un du chat pendant quelques minutes, ce qu'on appelle un timeout, ou carrément le bannir.
+
+Exemple : un troll débarque et spamme des insultes. Le modo supprime ses messages, lui met un timeout, et s'il recommence, c'est le ban. Le live continue tranquille.
+
+Les modos sont aussi aidés par des outils automatiques, qui bloquent les gros mots et freinent le spam. Mais c'est toujours un humain qui tranche les cas compliqués.
+
+Et toi, tu es modo sur une chaîne, ou tu aimerais l'être ? Dis-le en commentaire, et abonne-toi pour la suite.
