@@ -58,6 +58,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-11 | Le stuttering (technique) | `videos/2026-12-11_Stuttering.mp4` |
 | 2026-12-12 | Le prix d'un jeu : où va ton argent (business) | `videos/2026-12-12_Prix_jeu.mp4` |
 | 2026-12-13 | Les modérateurs du chat (streaming) | `videos/2026-12-13_Moderateurs.mp4` |
+| 2026-12-14 | Jouer beaucoup ou être accro : le trouble du jeu vidéo (santé) | `videos/2026-12-14_Trouble_jeu.mp4` |
 
 ---
 

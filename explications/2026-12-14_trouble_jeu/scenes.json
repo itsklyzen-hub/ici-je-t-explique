@@ -1,0 +1,176 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Jouer beaucoup ou *être accro*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Beaucoup jouer, *c'est être accro* ?",
+      "voix": "Tu joues plusieurs heures par jour, et quelqu'un te dit que tu es accro. Mais en vrai, jouer beaucoup, ce n'est pas forcément une addiction.",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un vrai *trouble* reconnu",
+      "detail": "Par l'Organisation mondiale de la santé",
+      "voix": "En deux mille dix-neuf, l'Organisation mondiale de la santé a reconnu le trouble du jeu vidéo. Mais il ne touche qu'une petite partie des joueurs.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cerveau",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Trois *signes* clés",
+      "detail": "En général pendant au moins un an",
+      "voix": "Les médecins regardent trois signes : tu n'arrives plus à t'arrêter, le jeu passe avant tout le reste, et tu continues même quand ça te cause de gros problèmes. En général, pendant au moins un an.",
+      "illustration": {
+        "type": "alerte"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Passion ou *problème* ?",
+      "voix": "Exemple : un joueur joue toute la soirée, mais il va en cours, voit ses potes et dort bien. Un autre ne mange plus, sèche les cours, et s'énerve dès qu'on coupe la console.",
+      "fenetres": [
+        {
+          "titre": "Passion",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 22,
+                "taille": 42
+              },
+              "m": {
+                "forme": "manette",
+                "x": 78,
+                "y": 60,
+                "taille": 22
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "saute",
+                "qui": "j",
+                "duree": 0.5,
+                "hauteur": 10
+              },
+              {
+                "t": 1.0,
+                "action": "expression",
+                "qui": "j",
+                "expression": "content"
+              },
+              {
+                "t": 1.2,
+                "action": "bulle",
+                "qui": "j",
+                "texte": "Je vais dormir !",
+                "duree": 1.6
+              },
+              {
+                "t": 1.6,
+                "action": "texte",
+                "x": 66,
+                "y": 36,
+                "texte": "ÉQUILIBRE",
+                "couleur": "accent2",
+                "duree": 1.8,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Problème",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 22,
+                "taille": 42,
+                "expression": "fache"
+              },
+              "m": {
+                "forme": "manette",
+                "x": 78,
+                "y": 60,
+                "taille": 22
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "bulle",
+                "qui": "j",
+                "texte": "Encore une !",
+                "duree": 1.4
+              },
+              {
+                "t": 1.0,
+                "action": "tremble",
+                "qui": "j",
+                "duree": 1.4
+              },
+              {
+                "t": 1.6,
+                "action": "texte",
+                "x": 66,
+                "y": 36,
+                "texte": "TOUT PASSE APRÈS",
+                "couleur": "accent3",
+                "duree": 1.8,
+                "taille": 11
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Si tu te *reconnais*",
+      "items": [
+        "Parles-en à un proche",
+        "Fixe-toi des limites",
+        "Demande de l'aide"
+      ],
+      "icones": [
+        "bulle",
+        "horloge",
+        "coeur"
+      ],
+      "voix": "Si tu te reconnais dans le deuxième cas, parles-en à un proche, fixe-toi des limites, et n'hésite pas à demander de l'aide à un médecin. Il n'y a aucune honte."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton *équilibre* avec le jeu ?",
+      "voix": "Et toi, tu dirais que tu as un bon équilibre avec le jeu ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Ça va, je gère",
+          "Je joue moins qu'avant",
+          "Merci pour la vidéo",
+          "GG",
+          "Je me pose la question"
+        ]
+      }
+    }
+  ]
+}
