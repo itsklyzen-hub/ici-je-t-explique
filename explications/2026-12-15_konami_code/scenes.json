@@ -1,0 +1,186 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le code *Konami*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Haut, haut, *bas, bas*",
+      "voix": "Haut, haut, bas, bas, gauche, droite, gauche, droite, bé, a. Si tu reconnais ça, c'est le code le plus célèbre du jeu vidéo. Mais d'où il vient ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un code *de triche*",
+      "detail": "Une suite de touches secrète",
+      "voix": "Un code de triche, c'est une suite de touches secrète qui débloque un avantage : des vies, des armes, des niveaux. Celui-là s'appelle le code Konami.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Né d'un jeu *trop dur*",
+      "detail": "Gradius, milieu des années 80",
+      "voix": "Au milieu des années quatre-vingt, un développeur adapte le jeu Gradius sur console. Le jeu est tellement dur qu'il n'arrive pas à le finir pendant ses tests. Alors il se crée un raccourci.",
+      "illustration": {
+        "type": "icone",
+        "nom": "fusee",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Sans code, *avec code*",
+      "voix": "Exemple : sans le code, ton petit vaisseau se fait détruire en quelques secondes. Avec le code, il récupère d'un coup presque tous les bonus, et il traverse le niveau.",
+      "fenetres": [
+        {
+          "titre": "Sans code",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "v": {
+                "forme": "fusee",
+                "couleur": "accent2",
+                "x": 18,
+                "y": 56,
+                "taille": 22
+              },
+              "e": {
+                "forme": "alerte",
+                "x": 70,
+                "y": 56,
+                "taille": 22
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "v",
+                "x": 50,
+                "duree": 0.8
+              },
+              {
+                "t": 1.1,
+                "action": "impact",
+                "sur": "v"
+              },
+              {
+                "t": 1.3,
+                "action": "disparait",
+                "qui": "v"
+              },
+              {
+                "t": 1.5,
+                "action": "texte",
+                "x": 45,
+                "y": 38,
+                "texte": "PERDU",
+                "couleur": "accent3",
+                "duree": 1.8,
+                "taille": 13
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Avec code",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "v": {
+                "forme": "fusee",
+                "couleur": "accent",
+                "x": 18,
+                "y": 56,
+                "taille": 22
+              },
+              "e": {
+                "forme": "alerte",
+                "x": 70,
+                "y": 56,
+                "taille": 22
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "flash"
+              },
+              {
+                "t": 0.4,
+                "action": "grandit",
+                "qui": "v",
+                "echelle": 1.5,
+                "duree": 0.3
+              },
+              {
+                "t": 0.6,
+                "action": "texte",
+                "x": 40,
+                "y": 38,
+                "texte": "BOOST !",
+                "couleur": "accent",
+                "duree": 1.4,
+                "taille": 13
+              },
+              {
+                "t": 1.0,
+                "action": "deplace",
+                "qui": "v",
+                "x": 88,
+                "duree": 1.2
+              },
+              {
+                "t": 1.6,
+                "action": "disparait",
+                "qui": "e"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Oublié, *puis gardé*",
+      "items": [
+        "Il devait l'enlever",
+        "Oublié dans le jeu",
+        "L'éditeur l'a gardé"
+      ],
+      "icones": [
+        "croix",
+        "alerte",
+        "check"
+      ],
+      "voix": "Il devait l'enlever avant la sortie, mais il l'a oublié. Les joueurs l'ont découvert, et l'éditeur a décidé de le garder. Depuis, il revient dans plein de jeux, et même sur des sites internet."
+    },
+    {
+      "type": "fin",
+      "texte": "D'autres *codes légendaires* ?",
+      "voix": "Et toi, tu connais d'autres codes de triche légendaires ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Je le connais par cœur",
+          "Il marche sur un site !",
+          "Trente vies, la base",
+          "GG",
+          "Je l'ai tapé direct"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Haut, haut, bas, bas, gauche, droite, gauche, droite, bé, a. Si tu reconnais ça, c'est le code le plus célèbre du jeu vidéo. Mais d'où il vient ?
+
+Un code de triche, c'est une suite de touches secrète qui débloque un avantage : des vies, des armes, des niveaux. Celui-là s'appelle le code Konami.
+
+Au milieu des années quatre-vingt, un développeur adapte le jeu Gradius sur console. Le jeu est tellement dur qu'il n'arrive pas à le finir pendant ses tests. Alors il se crée un raccourci.
+
+Exemple : sans le code, ton petit vaisseau se fait détruire en quelques secondes. Avec le code, il récupère d'un coup presque tous les bonus, et il traverse le niveau.
+
+Il devait l'enlever avant la sortie, mais il l'a oublié. Les joueurs l'ont découvert, et l'éditeur a décidé de le garder. Depuis, il revient dans plein de jeux, et même sur des sites internet.
+
+Et toi, tu connais d'autres codes de triche légendaires ? Dis-le en commentaire, et abonne-toi pour la suite.
