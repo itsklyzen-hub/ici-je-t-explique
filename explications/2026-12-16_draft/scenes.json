@@ -1,0 +1,191 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi la *draft* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Le match avant *le match*",
+      "voix": "Dans certains jeux esport, la partie commence avant même que les joueurs bougent. Ça s'appelle la draft : la phase de choix des personnages.",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Ban = *interdire*",
+      "detail": "Chaque équipe retire des persos",
+      "voix": "D'abord, chaque équipe bannit des personnages : ils sont interdits pour toute la partie. On retire souvent les plus forts, ou le perso préféré de l'adversaire.",
+      "illustration": {
+        "type": "icone",
+        "nom": "croix",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Pick = *choisir*",
+      "detail": "Chacun son tour",
+      "voix": "Ensuite, les équipes choisissent leurs personnages chacune leur tour. Et chaque choix donne une info à l'adversaire, qui peut y répondre.",
+      "illustration": {
+        "type": "icone",
+        "nom": "check",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Le *contre-pick*",
+      "voix": "Exemple : une équipe choisit un perso très fort au corps à corps. L'autre répond avec un perso qui tire de loin et le garde à distance. C'est le contre-pick.",
+      "fenetres": [
+        {
+          "titre": "Premier choix",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "r": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 30,
+                "taille": 40,
+                "expression": "fache"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "grandit",
+                "qui": "r",
+                "echelle": 1.3,
+                "duree": 0.4
+              },
+              {
+                "t": 0.9,
+                "action": "texte",
+                "x": 68,
+                "y": 40,
+                "texte": "CORPS À CORPS",
+                "couleur": "accent3",
+                "duree": 2.4,
+                "taille": 11
+              },
+              {
+                "t": 1.2,
+                "action": "tremble",
+                "qui": "r",
+                "duree": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "titre": "La réponse",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "r": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 22,
+                "taille": 40,
+                "expression": "fache"
+              },
+              "c": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 82,
+                "taille": 40,
+                "arme": true,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "r",
+                "x": 48,
+                "duree": 1.4
+              },
+              {
+                "t": 0.7,
+                "action": "tir",
+                "de": "c",
+                "vers": "r",
+                "duree": 0.2
+              },
+              {
+                "t": 0.9,
+                "action": "impact",
+                "sur": "r"
+              },
+              {
+                "t": 1.3,
+                "action": "tir",
+                "de": "c",
+                "vers": "r",
+                "duree": 0.2
+              },
+              {
+                "t": 1.5,
+                "action": "impact",
+                "sur": "r"
+              },
+              {
+                "t": 1.7,
+                "action": "tombe",
+                "qui": "r"
+              },
+              {
+                "t": 1.9,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "CONTRÉ !",
+                "couleur": "accent2",
+                "duree": 1.6,
+                "taille": 13
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pourquoi *c'est clé*",
+      "items": [
+        "Retirer les menaces",
+        "Garder des surprises",
+        "Contrer l'adversaire"
+      ],
+      "icones": [
+        "croix",
+        "etoile",
+        "cible"
+      ],
+      "voix": "C'est un vrai jeu de stratégie : retirer les menaces, garder des surprises pour la fin, et contrer l'adversaire. Une bonne draft peut faire gagner un match avant même qu'il commence."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton perso *toujours banni* ?",
+      "voix": "Et toi, c'est quel perso que tu bannis à chaque fois ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Toujours le même",
+          "Je ban le main adverse",
+          "La draft c'est la vie",
+          "GG",
+          "First pick ou rien"
+        ]
+      }
+    }
+  ]
+}

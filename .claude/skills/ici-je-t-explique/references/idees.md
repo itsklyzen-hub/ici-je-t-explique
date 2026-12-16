@@ -60,6 +60,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-13 | Les modérateurs du chat (streaming) | `videos/2026-12-13_Moderateurs.mp4` |
 | 2026-12-14 | Jouer beaucoup ou être accro : le trouble du jeu vidéo (santé) | `videos/2026-12-14_Trouble_jeu.mp4` |
 | 2026-12-15 | Le code Konami (culture) | `videos/2026-12-15_Konami_code.mp4` |
+| 2026-12-16 | La draft : picks et bans (esport) | `videos/2026-12-16_Draft.mp4` |
 
 ---
 
