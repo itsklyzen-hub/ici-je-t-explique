@@ -1,0 +1,163 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi le *cloud gaming* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Jouer *sans console* ?",
+      "voix": "Jouer à un gros jeu sur ton téléphone ou un vieux PC, sans console ni carte graphique ? C'est possible, grâce au cloud gaming.",
+      "illustration": {
+        "type": "icone",
+        "nom": "telephone",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Le jeu tourne *ailleurs*",
+      "detail": "Sur un serveur très puissant",
+      "voix": "Le principe : le jeu ne tourne pas chez toi, mais sur un ordinateur très puissant, dans un centre de données. Toi, tu reçois juste la vidéo, un peu comme un film en streaming.",
+      "illustration": {
+        "type": "icone",
+        "nom": "serveur",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Tes touches font *l'aller-retour*",
+      "detail": "Chaque action voyage sur internet",
+      "voix": "Quand tu appuies sur une touche, l'info part au serveur, le jeu calcule l'image, puis la renvoie vers ton écran. Le tout en une fraction de seconde.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "manette",
+          "serveur",
+          "ecran"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Bonne ou *mauvaise connexion*",
+      "voix": "Exemple : avec une bonne connexion, ton perso saute dès que tu appuies. Avec une connexion faible, il saute en retard, et l'image devient floue.",
+      "fenetres": [
+        {
+          "titre": "Bonne connexion",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 40,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "saute",
+                "qui": "j",
+                "duree": 0.6,
+                "hauteur": 18
+              },
+              {
+                "t": 0.6,
+                "action": "texte",
+                "x": 72,
+                "y": 40,
+                "texte": "INSTANTANÉ",
+                "couleur": "accent2",
+                "duree": 2.4,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Connexion faible",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.6,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 40,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "lag",
+                "x": 70,
+                "y": 60,
+                "duree": 1.0
+              },
+              {
+                "t": 1.5,
+                "action": "saute",
+                "qui": "j",
+                "duree": 0.6,
+                "hauteur": 18
+              },
+              {
+                "t": 1.6,
+                "action": "texte",
+                "x": 72,
+                "y": 40,
+                "texte": "EN RETARD",
+                "couleur": "accent3",
+                "duree": 1.8,
+                "taille": 11
+              },
+              {
+                "t": 1.6,
+                "action": "expression",
+                "qui": "j",
+                "expression": "fache"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Avantages et *limites*",
+      "items": [
+        "Pas de matériel cher",
+        "Une bonne connexion",
+        "Un petit délai en plus"
+      ],
+      "icones": [
+        "check",
+        "wifi",
+        "chrono"
+      ],
+      "voix": "L'avantage : pas besoin de matériel cher. La limite : il faut une connexion rapide et stable, et il reste souvent un petit délai, gênant dans les jeux de tir compétitifs."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as *déjà testé* ?",
+      "voix": "Et toi, tu as déjà joué en cloud gaming ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Sur mon téléphone, top",
+          "Trop de lag chez moi",
+          "Le futur du jeu",
+          "GG",
+          "Jamais testé"
+        ]
+      }
+    }
+  ]
+}

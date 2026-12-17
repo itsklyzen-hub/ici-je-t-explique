@@ -1,0 +1,11 @@
+Jouer à un gros jeu sur ton téléphone ou un vieux PC, sans console ni carte graphique ? C'est possible, grâce au cloud gaming.
+
+Le principe : le jeu ne tourne pas chez toi, mais sur un ordinateur très puissant, dans un centre de données. Toi, tu reçois juste la vidéo, un peu comme un film en streaming.
+
+Quand tu appuies sur une touche, l'info part au serveur, le jeu calcule l'image, puis la renvoie vers ton écran. Le tout en une fraction de seconde.
+
+Exemple : avec une bonne connexion, ton perso saute dès que tu appuies. Avec une connexion faible, il saute en retard, et l'image devient floue.
+
+L'avantage : pas besoin de matériel cher. La limite : il faut une connexion rapide et stable, et il reste souvent un petit délai, gênant dans les jeux de tir compétitifs.
+
+Et toi, tu as déjà joué en cloud gaming ? Dis-le en commentaire, et abonne-toi pour la suite.
