@@ -1,0 +1,187 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi un *DLC* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Le jeu est fini, *ou pas* ?",
+      "voix": "Tu as acheté ton jeu, et quelques mois plus tard, on te propose du contenu en plus, à payer. Ça s'appelle un D.L.C.",
+      "illustration": {
+        "type": "icone",
+        "nom": "telechargement",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "DLC = *contenu en plus*",
+      "detail": "Ajouté après la sortie",
+      "voix": "D.L.C., ça veut dire contenu téléchargeable. Ce sont des ajouts qui sortent après le jeu : nouvelles missions, personnages, cartes, ou simples tenues.",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Petit bonus ou *grosse extension*",
+      "detail": "Toutes les tailles existent",
+      "voix": "Il y en a de toutes les tailles. Certains ne changent que l'apparence, d'autres sont de vraies extensions, avec des heures d'aventure en plus.",
+      "illustration": {
+        "type": "icone",
+        "nom": "etoile",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Juste un look ou *un monde* ?",
+      "voix": "Exemple : un D.L.C. cosmétique change juste le look de ton perso. Une extension, elle, ajoute un nouveau monde à explorer, avec des ennemis et une histoire.",
+      "fenetres": [
+        {
+          "titre": "Cosmétique",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.5,
+            "acteurs": {
+              "a": {
+                "forme": "perso",
+                "couleur": "gris",
+                "x": 40,
+                "taille": 42
+              },
+              "b": {
+                "forme": "perso",
+                "couleur": "accent",
+                "x": 40,
+                "taille": 42,
+                "visible": false,
+                "expression": "content"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.8,
+                "action": "flash"
+              },
+              {
+                "t": 0.85,
+                "action": "disparait",
+                "qui": "a"
+              },
+              {
+                "t": 0.9,
+                "action": "apparait",
+                "qui": "b"
+              },
+              {
+                "t": 1.1,
+                "action": "texte",
+                "x": 72,
+                "y": 40,
+                "texte": "NOUVEAU LOOK",
+                "couleur": "accent",
+                "duree": 3.2,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Extension",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.5,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 18,
+                "taille": 38
+              },
+              "m": {
+                "forme": "globe",
+                "couleur": "accent2",
+                "x": 58,
+                "y": 56,
+                "taille": 34,
+                "visible": false
+              },
+              "e": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 84,
+                "taille": 38,
+                "regard": "gauche",
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "apparait",
+                "qui": "m"
+              },
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "j",
+                "x": 38,
+                "duree": 1.0
+              },
+              {
+                "t": 1.0,
+                "action": "apparait",
+                "qui": "e"
+              },
+              {
+                "t": 1.4,
+                "action": "texte",
+                "x": 55,
+                "y": 36,
+                "texte": "NOUVEAU MONDE",
+                "couleur": "accent2",
+                "duree": 2.8,
+                "taille": 11
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Avant *d'acheter*",
+      "items": [
+        "Regarde ce qu'il ajoute",
+        "Lis les avis",
+        "Attends les promos"
+      ],
+      "icones": [
+        "oeil",
+        "etoile",
+        "piece"
+      ],
+      "voix": "Le plus célèbre, c'est une armure de cheval vendue en deux mille six, très critiquée car elle ne servait presque à rien. Alors avant d'acheter, regarde bien ce que le D.L.C. ajoute vraiment."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton meilleur *DLC* ?",
+      "voix": "Et toi, c'est quoi le meilleur D.L.C. auquel tu as joué ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Une extension énorme",
+          "Que des skins chez moi",
+          "J'attends les promos",
+          "GG",
+          "L'armure de cheval !"
+        ]
+      }
+    }
+  ]
+}

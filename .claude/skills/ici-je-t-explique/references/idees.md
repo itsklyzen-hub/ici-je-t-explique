@@ -62,6 +62,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-15 | Le code Konami (culture) | `videos/2026-12-15_Konami_code.mp4` |
 | 2026-12-16 | La draft : picks et bans (esport) | `videos/2026-12-16_Draft.mp4` |
 | 2026-12-17 | Le cloud gaming (technique) | `videos/2026-12-17_Cloud_gaming.mp4` |
+| 2026-12-18 | Les DLC (business) | `videos/2026-12-18_DLC.mp4` |
 
 ---
 
