@@ -1,0 +1,190 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi *une LAN* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi les finales se jouent *en LAN* ?",
+      "voix": "Les plus grandes finales d'esport ne se jouent jamais à la maison. Les joueurs sont tous dans la même salle. On dit que le tournoi se joue en LAN.",
+      "illustration": {
+        "type": "icone",
+        "nom": "trophee",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "LAN = *réseau local*",
+      "detail": "Tous branchés au même réseau",
+      "voix": "LAN, ça veut dire réseau local. Tous les ordinateurs sont reliés au même réseau, dans le même lieu, sans passer par internet.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "pc",
+          "cable",
+          "pc"
+        ],
+        "liens": "plus"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Presque *zéro latence*",
+      "detail": "Même ping pour tous",
+      "voix": "Résultat : presque aucune latence, et la même pour tout le monde. Personne n'est avantagé parce qu'il habite plus près du serveur.",
+      "illustration": {
+        "type": "icone",
+        "nom": "eclair",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Même tir, *pas le même résultat*",
+      "voix": "Exemple : en ligne, avec du lag, tu tires et l'ennemi n'est déjà plus là. En LAN, ton tir part tout de suite, et il touche.",
+      "fenetres": [
+        {
+          "titre": "En ligne",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 3.8,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 17,
+                "taille": 42,
+                "arme": true
+              },
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 80,
+                "taille": 42,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.6,
+                "action": "lag",
+                "x": 50,
+                "y": 40,
+                "duree": 0.7
+              },
+              {
+                "t": 0.7,
+                "action": "tir",
+                "de": "toi",
+                "vers": "ennemi",
+                "duree": 0.4,
+                "rate": true
+              },
+              {
+                "t": 0.95,
+                "action": "teleporte",
+                "qui": "ennemi",
+                "x": 62
+              },
+              {
+                "t": 1.5,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "RATÉ",
+                "couleur": "rouge",
+                "duree": 2.2,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "En LAN",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 3.8,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 17,
+                "taille": 42,
+                "arme": true
+              },
+              "ennemi": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 80,
+                "taille": 42,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.7,
+                "action": "tir",
+                "de": "toi",
+                "vers": "ennemi",
+                "duree": 0.15
+              },
+              {
+                "t": 0.85,
+                "action": "impact",
+                "sur": "ennemi"
+              },
+              {
+                "t": 1.1,
+                "action": "tombe",
+                "qui": "ennemi"
+              },
+              {
+                "t": 1.2,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "TOUCHÉ",
+                "couleur": "accent2",
+                "duree": 2.4,
+                "taille": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Les autres *avantages*",
+      "items": [
+        "Des arbitres à côté",
+        "Pas de triche à distance",
+        "Le public dans la salle"
+      ],
+      "icones": [
+        "oeil",
+        "cadenas",
+        "personne"
+      ],
+      "voix": "En plus, les arbitres surveillent les joueurs, la triche est bien plus dure, et le public met l'ambiance. Le plus célèbre, c'est la DreamHack, née en Suède en mille neuf cent quatre-vingt-quatorze."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as déjà fait *une LAN* ?",
+      "voix": "Et toi, tu as déjà fait une LAN avec tes potes ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Oui chez un pote !",
+          "Jamais, ça a l'air trop bien",
+          "La meilleure ambiance",
+          "GG",
+          "On ramenait nos PC"
+        ]
+      }
+    }
+  ]
+}

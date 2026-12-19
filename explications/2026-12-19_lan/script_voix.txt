@@ -1,0 +1,11 @@
+Les plus grandes finales d'esport ne se jouent jamais à la maison. Les joueurs sont tous dans la même salle. On dit que le tournoi se joue en LAN.
+
+LAN, ça veut dire réseau local. Tous les ordinateurs sont reliés au même réseau, dans le même lieu, sans passer par internet.
+
+Résultat : presque aucune latence, et la même pour tout le monde. Personne n'est avantagé parce qu'il habite plus près du serveur.
+
+Exemple : en ligne, avec du lag, tu tires et l'ennemi n'est déjà plus là. En LAN, ton tir part tout de suite, et il touche.
+
+En plus, les arbitres surveillent les joueurs, la triche est bien plus dure, et le public met l'ambiance. Le plus célèbre, c'est la DreamHack, née en Suède en mille neuf cent quatre-vingt-quatorze.
+
+Et toi, tu as déjà fait une LAN avec tes potes ? Dis-le en commentaire, et abonne-toi pour la suite.
