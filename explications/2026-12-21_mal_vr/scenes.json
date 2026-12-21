@@ -1,0 +1,162 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le mal de la *VR*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi la VR *donne la nausée* ?",
+      "voix": "Tu mets un casque de réalité virtuelle, tu avances dans le jeu, et au bout de quelques minutes, tu as la tête qui tourne et envie de vomir. Pourquoi ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "casque",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Ça s'appelle la *cybercinétose*",
+      "detail": "Le mal des transports du virtuel",
+      "voix": "Ça s'appelle la cybercinétose. C'est comme le mal des transports, mais dans le virtuel : vertiges, mal de tête, nausées.",
+      "illustration": {
+        "type": "icone",
+        "nom": "alerte",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Tes sens *ne sont pas d'accord*",
+      "detail": "Les yeux contre l'oreille interne",
+      "voix": "La cause : tes yeux voient que tu bouges, mais ton oreille interne, qui gère l'équilibre, sent que ton corps ne bouge pas. Ton cerveau reçoit deux messages qui se contredisent.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "oeil",
+          "croix",
+          "cerveau"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Tes yeux *contre* ton corps",
+      "voix": "Exemple : dans le jeu, ton perso court. Mais en vrai, tu es immobile dans ton salon. Ton cerveau ne comprend plus, et la tête se met à tourner.",
+      "fenetres": [
+        {
+          "titre": "Dans le jeu",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 85,
+                "duree": 1.4
+              },
+              {
+                "t": 1.0,
+                "action": "texte",
+                "x": 55,
+                "y": 40,
+                "texte": "ÇA BOUGE",
+                "couleur": "accent2",
+                "duree": 2.6,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "En vrai",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 50,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "texte",
+                "x": 72,
+                "y": 40,
+                "texte": "IMMOBILE",
+                "couleur": "blanc",
+                "duree": 2.8,
+                "taille": 11
+              },
+              {
+                "t": 1.4,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "surpris"
+              },
+              {
+                "t": 1.6,
+                "action": "tremble",
+                "qui": "toi",
+                "duree": 1.4
+              },
+              {
+                "t": 2.4,
+                "action": "bulle",
+                "qui": "toi",
+                "texte": "Ça tourne...",
+                "duree": 1.4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pour *limiter la nausée*",
+      "items": [
+        "Sessions courtes",
+        "Joue assis",
+        "Fais des pauses"
+      ],
+      "icones": [
+        "chrono",
+        "personne",
+        "horloge"
+      ],
+      "voix": "Pour limiter ça, commence par des sessions courtes, joue assis si tu es instable, et fais des pauses régulières. Et si ça tourne, enlève le casque tout de suite."
+    },
+    {
+      "type": "fin",
+      "texte": "La VR, ça te *rend malade* ?",
+      "voix": "Et toi, la réalité virtuelle, ça te rend malade ou pas du tout ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Au bout de cinq minutes",
+          "Jamais, je suis solide",
+          "Ça dépend du jeu",
+          "GG",
+          "Assis, ça va mieux"
+        ]
+      }
+    }
+  ]
+}

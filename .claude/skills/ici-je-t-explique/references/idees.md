@@ -65,6 +65,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-18 | Les DLC (business) | `videos/2026-12-18_DLC.mp4` |
 | 2026-12-19 | C'est quoi une LAN ? (esport) | `videos/2026-12-19_LAN.mp4` |
 | 2026-12-20 | C'est quoi un PNJ ? (culture, mots du gaming) | `videos/2026-12-20_PNJ.mp4` |
+| 2026-12-21 | Le mal de la VR, la cybercinétose (santé) | `videos/2026-12-21_Mal_VR.mp4` |
 
 ---
 
