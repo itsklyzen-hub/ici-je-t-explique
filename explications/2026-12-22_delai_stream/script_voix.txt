@@ -1,0 +1,11 @@
+Tu écris dans le chat, et le streamer te répond plusieurs secondes après. Il ne t'ignore pas : c'est le délai du live.
+
+Ce que tu vois n'est jamais en direct pur. Souvent, l'image arrive avec quelques secondes de retard, et parfois plus de dix.
+
+Parce que la vidéo voyage. Elle est compressée sur l'ordinateur du streamer, envoyée aux serveurs, convertie en plusieurs qualités, puis ton lecteur en garde quelques secondes en réserve pour ne pas couper.
+
+Exemple : le streamer dit coucou au chat. Toi, tu le vois cinq secondes plus tard. Et ta réponse met encore du temps à lui arriver.
+
+Les plateformes ont un mode faible latence pour réduire ce retard. Mais certains streamers ajoutent un délai exprès, pour que personne ne regarde leur live et voie où ils sont en pleine partie.
+
+Et toi, tu as déjà remarqué le délai en regardant un live ? Dis-le en commentaire, et abonne-toi pour la suite.

@@ -1,0 +1,165 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *délai* d'un live",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi le streamer *répond en retard* ?",
+      "voix": "Tu écris dans le chat, et le streamer te répond plusieurs secondes après. Il ne t'ignore pas : c'est le délai du live.",
+      "illustration": {
+        "type": "icone",
+        "nom": "live",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Le direct n'est *jamais direct*",
+      "detail": "Quelques secondes de retard",
+      "voix": "Ce que tu vois n'est jamais en direct pur. Souvent, l'image arrive avec quelques secondes de retard, et parfois plus de dix.",
+      "illustration": {
+        "type": "chrono"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Un long *voyage*",
+      "detail": "Compression, serveurs, mémoire tampon",
+      "voix": "Parce que la vidéo voyage. Elle est compressée sur l'ordinateur du streamer, envoyée aux serveurs, convertie en plusieurs qualités, puis ton lecteur en garde quelques secondes en réserve pour ne pas couper.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "pc",
+          "serveur",
+          "telephone"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Même moment, *pas le même écran*",
+      "voix": "Exemple : le streamer dit coucou au chat. Toi, tu le vois cinq secondes plus tard. Et ta réponse met encore du temps à lui arriver.",
+      "fenetres": [
+        {
+          "titre": "Le streamer",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.2,
+            "acteurs": {
+              "s": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 42
+              },
+              "cam": {
+                "forme": "camera",
+                "couleur": "blanc",
+                "x": 75,
+                "y": 60,
+                "taille": 32
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "bulle",
+                "qui": "s",
+                "texte": "Coucou le chat !",
+                "duree": 1.6
+              },
+              {
+                "t": 0.5,
+                "action": "saute",
+                "qui": "s",
+                "duree": 0.5,
+                "hauteur": 10
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Toi",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.2,
+            "acteurs": {
+              "v": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 25,
+                "taille": 42
+              },
+              "ecran": {
+                "forme": "ecran",
+                "couleur": "accent2",
+                "x": 70,
+                "y": 58,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "compteur",
+                "x": 70,
+                "y": 30,
+                "de": 0,
+                "a": 5,
+                "suffixe": " s",
+                "duree": 2.2,
+                "couleur": "accent",
+                "taille": 12
+              },
+              {
+                "t": 2.5,
+                "action": "flash"
+              },
+              {
+                "t": 2.6,
+                "action": "bulle",
+                "qui": "v",
+                "texte": "Ah, coucou !",
+                "duree": 1.4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Le délai, *on peut le régler*",
+      "items": [
+        "Mode faible latence",
+        "Délai ajouté exprès",
+        "Contre les espions en partie"
+      ],
+      "icones": [
+        "eclair",
+        "horloge",
+        "cadenas"
+      ],
+      "voix": "Les plateformes ont un mode faible latence pour réduire ce retard. Mais certains streamers ajoutent un délai exprès, pour que personne ne regarde leur live et voie où ils sont en pleine partie."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as déjà *remarqué* le délai ?",
+      "voix": "Et toi, tu as déjà remarqué le délai en regardant un live ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Il répond trop tard",
+          "Ah, c'était ça !",
+          "Le mode faible latence !",
+          "GG",
+          "Cinq secondes, facile"
+        ]
+      }
+    }
+  ]
+}

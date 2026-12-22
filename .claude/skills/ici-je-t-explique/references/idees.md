@@ -66,6 +66,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-19 | C'est quoi une LAN ? (esport) | `videos/2026-12-19_LAN.mp4` |
 | 2026-12-20 | C'est quoi un PNJ ? (culture, mots du gaming) | `videos/2026-12-20_PNJ.mp4` |
 | 2026-12-21 | Le mal de la VR, la cybercinétose (santé) | `videos/2026-12-21_Mal_VR.mp4` |
+| 2026-12-22 | Le délai d'un live (streaming) | `videos/2026-12-22_Delai_stream.mp4` |
 
 ---
 
@@ -86,7 +87,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 - ~~**C'est quoi un raid ?** : « 2 000 personnes débarquent d'un coup dans ton chat. »~~
 - ~~**Le bitrate** : « Pourquoi ton live est flou quand ça bouge ? »~~
 - **Affilié ou partenaire Twitch** : « Les vraies conditions pour être payé. »
-- **Le délai d'un stream** : « Pourquoi le streamer répond 5 secondes après ton message ? »
+- ~~**Le délai d'un stream** : « Pourquoi le streamer répond 5 secondes après ton message ? »~~
 - **L'algorithme de Twitch** : « Pourquoi les petits streams sont invisibles. »
 - ~~**Le setup d'un streamer** : « OBS, scènes, overlays : comment ça marche en 1 min. »~~
 - ~~**Les clips et les VOD** : « Pourquoi ce clip a explosé et pas le live. »~~
