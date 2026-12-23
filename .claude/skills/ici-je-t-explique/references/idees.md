@@ -67,6 +67,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-20 | C'est quoi un PNJ ? (culture, mots du gaming) | `videos/2026-12-20_PNJ.mp4` |
 | 2026-12-21 | Le mal de la VR, la cybercinétose (santé) | `videos/2026-12-21_Mal_VR.mp4` |
 | 2026-12-22 | Le délai d'un live (streaming) | `videos/2026-12-22_Delai_stream.mp4` |
+| 2026-12-23 | C'est quoi le ray tracing ? (technique) | `videos/2026-12-23_Ray_tracing.mp4` |
 
 ---
 

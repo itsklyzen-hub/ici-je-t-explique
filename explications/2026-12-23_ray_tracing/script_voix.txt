@@ -1,0 +1,11 @@
+Dans les options graphiques, tu vois souvent ray tracing. Tu l'actives, le jeu devient magnifique, mais ton nombre d'images par seconde s'effondre. Pourquoi ?
+
+Le ray tracing, c'est le traçage de rayons. Le jeu envoie des rayons de lumière virtuels, qui rebondissent sur les objets, comme dans la réalité.
+
+Avant, les jeux faisaient semblant. Avec la rastérisation, les reflets et les ombres sont des astuces. Ça va vite, mais ce n'est pas toujours réaliste.
+
+Exemple : sans ray tracing, tu restes à cent vingt images par seconde. Avec, la lumière rebondit sur le sol et ton perso, les reflets sont superbes, mais tu tombes à soixante-dix.
+
+Les premières cartes graphiques capables de le faire en temps réel sont sorties en deux mille dix-huit. Aujourd'hui, on l'utilise souvent avec l'upscaling, pour récupérer des images par seconde.
+
+Et toi, le ray tracing, tu l'actives ou tu préfères les images par seconde ? Dis-le en commentaire, et abonne-toi pour la suite.

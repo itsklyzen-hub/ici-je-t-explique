@@ -1,0 +1,203 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi le *ray tracing* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "À quoi sert le *ray tracing* ?",
+      "voix": "Dans les options graphiques, tu vois souvent ray tracing. Tu l'actives, le jeu devient magnifique, mais ton nombre d'images par seconde s'effondre. Pourquoi ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "gpu",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Simuler *la vraie lumière*",
+      "detail": "Des rayons qui rebondissent",
+      "voix": "Le ray tracing, c'est le traçage de rayons. Le jeu envoie des rayons de lumière virtuels, qui rebondissent sur les objets, comme dans la réalité.",
+      "illustration": {
+        "type": "icone",
+        "nom": "eclair",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Avant, *des astuces*",
+      "detail": "La rastérisation fait semblant",
+      "voix": "Avant, les jeux faisaient semblant. Avec la rastérisation, les reflets et les ombres sont des astuces. Ça va vite, mais ce n'est pas toujours réaliste.",
+      "illustration": {
+        "type": "icone",
+        "nom": "oeil",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Plus beau, *mais plus lourd*",
+      "voix": "Exemple : sans ray tracing, tu restes à cent vingt images par seconde. Avec, la lumière rebondit sur le sol et ton perso, les reflets sont superbes, mais tu tombes à soixante-dix.",
+      "fenetres": [
+        {
+          "titre": "Sans",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "sol": {
+                "forme": "etoile",
+                "couleur": "accent",
+                "x": 82,
+                "y": 30,
+                "taille": 22
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 40,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "compteur",
+                "x": 20,
+                "y": 36,
+                "de": 120,
+                "a": 120,
+                "suffixe": " FPS",
+                "duree": 2.2,
+                "couleur": "accent2",
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Avec",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "sol": {
+                "forme": "etoile",
+                "couleur": "accent",
+                "x": 82,
+                "y": 30,
+                "taille": 22
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 40,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "compteur",
+                "x": 20,
+                "y": 36,
+                "de": 120,
+                "a": 70,
+                "suffixe": " FPS",
+                "duree": 2.2,
+                "couleur": "rouge",
+                "taille": 11
+              },
+              {
+                "t": 0.6,
+                "action": "tir",
+                "de": "sol",
+                "vers": "toi",
+                "duree": 0.5,
+                "couleur": "accent"
+              },
+              {
+                "t": 1.0,
+                "action": "tir",
+                "x": 30,
+                "y": 88,
+                "de": "toi",
+                "duree": 0.5,
+                "couleur": "accent"
+              },
+              {
+                "t": 1.4,
+                "action": "tir",
+                "de": "sol",
+                "x": 55,
+                "y": 88,
+                "duree": 0.5,
+                "couleur": "accent"
+              },
+              {
+                "t": 1.8,
+                "action": "texte",
+                "x": 60,
+                "y": 44,
+                "texte": "REFLETS",
+                "couleur": "accent",
+                "duree": 2.0,
+                "taille": 10
+              },
+              {
+                "t": 2.2,
+                "action": "tir",
+                "de": "sol",
+                "vers": "toi",
+                "duree": 0.5,
+                "couleur": "accent"
+              },
+              {
+                "t": 2.7,
+                "action": "tir",
+                "de": "toi",
+                "x": 70,
+                "y": 88,
+                "duree": 0.4,
+                "couleur": "accent"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Ce qu'il faut *savoir*",
+      "items": [
+        "Il faut une carte compatible",
+        "Ça coûte des FPS",
+        "Souvent avec l'upscaling"
+      ],
+      "icones": [
+        "gpu",
+        "chrono",
+        "fusee"
+      ],
+      "voix": "Les premières cartes graphiques capables de le faire en temps réel sont sorties en deux mille dix-huit. Aujourd'hui, on l'utilise souvent avec l'upscaling, pour récupérer des images par seconde."
+    },
+    {
+      "type": "fin",
+      "texte": "*Activé* ou pas ?",
+      "voix": "Et toi, le ray tracing, tu l'actives ou tu préfères les images par seconde ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Les FPS avant tout",
+          "Activé, c'est trop beau",
+          "Mon PC dit non",
+          "GG",
+          "Seulement en solo"
+        ]
+      }
+    }
+  ]
+}
