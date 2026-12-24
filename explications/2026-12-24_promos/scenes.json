@@ -1,0 +1,206 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Les *promos* sur les jeux",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi les jeux sont *en promo* ?",
+      "voix": "À chaque fin d'année, les boutiques de jeux vidéo sont pleines de promos. Moins cinquante, moins soixante-quinze pour cent. Mais pourquoi les studios bradent leurs propres jeux ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "billet",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "C'est le studio *qui décide*",
+      "detail": "Avec la boutique",
+      "voix": "D'abord, ce n'est pas la boutique qui baisse le prix toute seule. C'est le studio ou l'éditeur qui choisit de participer aux soldes et fixe la réduction.",
+      "illustration": {
+        "type": "icone",
+        "nom": "personne",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Le jeu *redevient visible*",
+      "detail": "Mis en avant pendant les soldes",
+      "voix": "Pendant les soldes, le jeu est mis en avant. Ceux qui l'avaient en liste de souhaits sont prévenus, et un vieux jeu peut se remettre à rapporter de l'argent.",
+      "illustration": {
+        "type": "icone",
+        "nom": "oeil",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Moins cher, *mais plus vendu*",
+      "voix": "Exemple : à soixante euros, une personne l'achète. À vingt euros, ils sont douze. Au final, le studio peut gagner plus avec le prix réduit.",
+      "fenetres": [
+        {
+          "titre": "Plein prix",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "jeu": {
+                "forme": "manette",
+                "couleur": "accent",
+                "x": 78,
+                "y": 55,
+                "taille": 28
+              },
+              "p1": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 38
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "texte",
+                "x": 78,
+                "y": 46,
+                "texte": "60 €",
+                "couleur": "blanc",
+                "duree": 2.4,
+                "taille": 12
+              },
+              {
+                "t": 0.4,
+                "action": "compteur",
+                "x": 38,
+                "y": 38,
+                "de": 0,
+                "a": 1,
+                "suffixe": " vente",
+                "duree": 2.0,
+                "couleur": "blanc",
+                "taille": 10
+              }
+            ]
+          }
+        },
+        {
+          "titre": "En promo",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "jeu": {
+                "forme": "manette",
+                "couleur": "accent",
+                "x": 78,
+                "y": 55,
+                "taille": 28
+              },
+              "p1": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 38
+              },
+              "p2": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 28,
+                "taille": 38,
+                "visible": false
+              },
+              "p3": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 40,
+                "taille": 38,
+                "visible": false
+              },
+              "p4": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 52,
+                "taille": 38,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.2,
+                "action": "texte",
+                "x": 78,
+                "y": 46,
+                "texte": "20 €",
+                "couleur": "accent2",
+                "duree": 2.4,
+                "taille": 12
+              },
+              {
+                "t": 0.6,
+                "action": "apparait",
+                "qui": "p2"
+              },
+              {
+                "t": 0.9,
+                "action": "apparait",
+                "qui": "p3"
+              },
+              {
+                "t": 1.2,
+                "action": "apparait",
+                "qui": "p4"
+              },
+              {
+                "t": 0.4,
+                "action": "compteur",
+                "x": 38,
+                "y": 38,
+                "de": 1,
+                "a": 12,
+                "suffixe": " ventes",
+                "duree": 2.0,
+                "couleur": "accent",
+                "taille": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pour *bien en profiter*",
+      "items": [
+        "Mets tes jeux en souhaits",
+        "Compare les prix",
+        "N'achète pas tout"
+      ],
+      "icones": [
+        "coeur",
+        "oeil",
+        "croix"
+      ],
+      "voix": "Pour en profiter, mets les jeux qui t'intéressent en liste de souhaits, compare les prix, et n'achète pas un jeu juste parce qu'il est en promo."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton meilleur *achat en promo* ?",
+      "voix": "Et toi, c'est quoi ta meilleure affaire en promo ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Trois jeux pour dix euros",
+          "J'attends les soldes",
+          "Ma pile de jeux pas finis",
+          "GG",
+          "Je craque à chaque fois"
+        ]
+      }
+    }
+  ]
+}
