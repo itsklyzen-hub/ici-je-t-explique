@@ -1,0 +1,213 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *rage quit*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "C'est quoi un *rage quit* ?",
+      "voix": "Ton coéquipier rate tout, il s'énerve, et d'un coup, il quitte la partie. Toi, tu te retrouves en infériorité. Ça s'appelle un rage quit.",
+      "illustration": {
+        "type": "icone",
+        "nom": "croix",
+        "couleur": "rouge"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Quitter *sous la colère*",
+      "detail": "Rage veut dire colère",
+      "voix": "En anglais, rage veut dire colère et quit veut dire quitter. Le rage quit, c'est abandonner une partie d'un coup, parce qu'on est énervé ou frustré.",
+      "illustration": {
+        "type": "icone",
+        "nom": "alerte",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "C'est *l'équipe* qui paie",
+      "detail": "Elle joue à un de moins",
+      "voix": "Le problème, c'est que dans un jeu en équipe, ceux qui restent jouent à un de moins. La partie devient presque impossible à gagner.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "personne",
+          "croix",
+          "trophee"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Un départ, *toute l'équipe* coule",
+      "voix": "Exemple : ton coéquipier perd un duel, il crie, et il se déconnecte. Vous voilà deux contre trois, et l'équipe adverse en profite.",
+      "fenetres": [
+        {
+          "titre": "Le rage quit",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 45,
+                "taille": 42
+              },
+              "pc": {
+                "forme": "manette",
+                "couleur": "blanc",
+                "x": 75,
+                "y": 60,
+                "taille": 22
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "fache"
+              },
+              {
+                "t": 0.5,
+                "action": "tremble",
+                "qui": "toi",
+                "duree": 1.0
+              },
+              {
+                "t": 0.8,
+                "action": "bulle",
+                "qui": "toi",
+                "texte": "J'arrête !",
+                "duree": 1.0
+              },
+              {
+                "t": 2.0,
+                "action": "disparait",
+                "qui": "toi"
+              },
+              {
+                "t": 2.2,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "DÉCONNECTÉ",
+                "couleur": "rouge",
+                "duree": 1.6,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Ton équipe",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "a": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 38
+              },
+              "b": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 38
+              },
+              "c": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 62,
+                "taille": 38,
+                "regard": "gauche"
+              },
+              "d": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 75,
+                "taille": 38,
+                "regard": "gauche"
+              },
+              "e": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 88,
+                "taille": 38,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "expression",
+                "qui": "a",
+                "expression": "surpris"
+              },
+              {
+                "t": 0.5,
+                "action": "expression",
+                "qui": "b",
+                "expression": "surpris"
+              },
+              {
+                "t": 0.8,
+                "action": "texte",
+                "x": 46,
+                "y": 44,
+                "texte": "UN DE MOINS",
+                "couleur": "accent",
+                "duree": 2.8,
+                "taille": 14
+              },
+              {
+                "t": 2.0,
+                "action": "saute",
+                "qui": "d",
+                "duree": 0.5,
+                "hauteur": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Les jeux *le punissent*",
+      "items": [
+        "Moins de points",
+        "Moins d'expérience",
+        "Interdiction temporaire"
+      ],
+      "icones": [
+        "trophee",
+        "etoile",
+        "cadenas"
+      ],
+      "voix": "C'est pour ça que beaucoup de jeux en ligne punissent ceux qui quittent souvent : moins de points de classement, moins d'expérience, ou une interdiction de jouer pendant un moment."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as déjà *rage quit* ?",
+      "voix": "Et toi, tu as déjà rage quit, ou tu restes jusqu'au bout ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Jamais, je reste",
+          "Une fois, j'avoue",
+          "Ma manette a souffert",
+          "GG",
+          "Toujours jusqu'au bout"
+        ]
+      }
+    }
+  ]
+}

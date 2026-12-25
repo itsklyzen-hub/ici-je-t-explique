@@ -69,6 +69,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-22 | Le délai d'un live (streaming) | `videos/2026-12-22_Delai_stream.mp4` |
 | 2026-12-23 | C'est quoi le ray tracing ? (technique) | `videos/2026-12-23_Ray_tracing.mp4` |
 | 2026-12-24 | Pourquoi les jeux sont en promo (business) | `videos/2026-12-24_Promos.mp4` |
+| 2026-12-25 | C'est quoi un rage quit ? (culture, mots du gaming) | `videos/2026-12-25_Rage_quit.mp4` |
 
 ---
 
