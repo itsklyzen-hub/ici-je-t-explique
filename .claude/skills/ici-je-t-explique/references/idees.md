@@ -70,6 +70,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-23 | C'est quoi le ray tracing ? (technique) | `videos/2026-12-23_Ray_tracing.mp4` |
 | 2026-12-24 | Pourquoi les jeux sont en promo (business) | `videos/2026-12-24_Promos.mp4` |
 | 2026-12-25 | C'est quoi un rage quit ? (culture, mots du gaming) | `videos/2026-12-25_Rage_quit.mp4` |
+| 2026-12-26 | Le coach en esport (esport) | `videos/2026-12-26_Coach_esport.mp4` |
 
 ---
 
