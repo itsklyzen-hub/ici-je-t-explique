@@ -1,0 +1,220 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Les *emotes* du chat",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "C'est quoi *les emotes* ?",
+      "voix": "Dans le chat d'un live, tu vois des petites images partout au lieu des mots. Ce sont les emotes, et c'est presque une langue à part.",
+      "illustration": {
+        "type": "icone",
+        "nom": "bulle",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Des *émojis du live*",
+      "detail": "Une image pour une réaction",
+      "voix": "Une emote, c'est une petite image que tu tapes dans le chat, comme un émoji. Elle sert à réagir vite : rire, surprise, encouragement.",
+      "illustration": {
+        "type": "icone",
+        "nom": "coeur",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Pour tous *ou pour les abonnés*",
+      "detail": "Globales ou propres à la chaîne",
+      "voix": "Certaines emotes marchent partout, pour tout le monde. D'autres sont créées par le streamer, et il faut s'abonner à sa chaîne pour les débloquer.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Un raté, *et le chat explose*",
+      "voix": "Exemple : le streamer rate un saut tout bête. En une seconde, le chat se remplit d'emotes qui rigolent. Pas besoin d'écrire une phrase.",
+      "fenetres": [
+        {
+          "titre": "Le live",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "s": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 42
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "s",
+                "x": 55,
+                "duree": 0.6
+              },
+              {
+                "t": 1.0,
+                "action": "saute",
+                "qui": "s",
+                "duree": 0.6,
+                "hauteur": 18
+              },
+              {
+                "t": 1.6,
+                "action": "tombe",
+                "qui": "s"
+              },
+              {
+                "t": 1.8,
+                "action": "texte",
+                "x": 60,
+                "y": 40,
+                "texte": "RATÉ",
+                "couleur": "rouge",
+                "duree": 1.8,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Le chat",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "e0": {
+                "forme": "coeur",
+                "couleur": "accent3",
+                "x": 25,
+                "y": 55,
+                "taille": 26,
+                "visible": false
+              },
+              "e1": {
+                "forme": "etoile",
+                "couleur": "accent",
+                "x": 45,
+                "y": 45,
+                "taille": 26,
+                "visible": false
+              },
+              "e2": {
+                "forme": "eclair",
+                "couleur": "accent2",
+                "x": 65,
+                "y": 58,
+                "taille": 26,
+                "visible": false
+              },
+              "e3": {
+                "forme": "coeur",
+                "couleur": "accent3",
+                "x": 82,
+                "y": 45,
+                "taille": 26,
+                "visible": false
+              },
+              "e4": {
+                "forme": "etoile",
+                "couleur": "accent",
+                "x": 35,
+                "y": 70,
+                "taille": 26,
+                "visible": false
+              },
+              "e5": {
+                "forme": "bulle",
+                "couleur": "blanc",
+                "x": 72,
+                "y": 72,
+                "taille": 26,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "apparait",
+                "qui": "e0"
+              },
+              {
+                "t": 0.65,
+                "action": "apparait",
+                "qui": "e1"
+              },
+              {
+                "t": 0.9,
+                "action": "apparait",
+                "qui": "e2"
+              },
+              {
+                "t": 1.15,
+                "action": "apparait",
+                "qui": "e3"
+              },
+              {
+                "t": 1.4,
+                "action": "apparait",
+                "qui": "e4"
+              },
+              {
+                "t": 1.65,
+                "action": "apparait",
+                "qui": "e5"
+              },
+              {
+                "t": 2.2,
+                "action": "grandit",
+                "qui": "e1",
+                "echelle": 1.5,
+                "duree": 0.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pourquoi c'est *si important*",
+      "items": [
+        "Réagir en une seconde",
+        "Une blague de la commu",
+        "Une raison de s'abonner"
+      ],
+      "icones": [
+        "eclair",
+        "personne",
+        "etoile"
+      ],
+      "voix": "Les emotes permettent de réagir en une seconde, elles deviennent des blagues entre habitués, et pour le streamer, ce sont une vraie raison de s'abonner."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton *emote préférée* ?",
+      "voix": "Et toi, c'est quoi ton emote préférée dans le chat ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Celle qui rigole",
+          "Le cœur, toujours",
+          "Je spamme tout",
+          "GG",
+          "Celle de mon streamer"
+        ]
+      }
+    }
+  ]
+}
