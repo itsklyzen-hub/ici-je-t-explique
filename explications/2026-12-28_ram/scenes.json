@@ -1,0 +1,205 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "C'est quoi *la RAM* ?",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "À quoi sert *la RAM* ?",
+      "voix": "Quand tu achètes un P.C. gamer, on te parle toujours de la RAM. Seize gigas, trente-deux gigas. Mais ça sert à quoi, exactement ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "pc",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "La *mémoire de travail*",
+      "detail": "Rapide, mais temporaire",
+      "voix": "La RAM, c'est la mémoire vive. Ton ordinateur y met ce dont le jeu a besoin tout de suite : la carte, les personnages, les sons. Elle est très rapide, mais elle se vide quand tu éteins.",
+      "illustration": {
+        "type": "icone",
+        "nom": "eclair",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Le bureau et *l'armoire*",
+      "detail": "La RAM et le SSD",
+      "voix": "Imagine un bureau et une armoire. Le S.S.D., c'est l'armoire : il range tout, mais c'est loin. La RAM, c'est le bureau : petit, mais tout est sous la main.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "serveur",
+          "ecran"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Assez de place, *ou pas*",
+      "voix": "Exemple : avec assez de RAM, tout est sur le bureau et le jeu est fluide. Sans assez de RAM, l'ordinateur fait des allers-retours vers l'armoire, et ça saccade.",
+      "fenetres": [
+        {
+          "titre": "Assez de RAM",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "ssd": {
+                "forme": "serveur",
+                "couleur": "accent3",
+                "x": 15,
+                "y": 55,
+                "taille": 28
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 60,
+                "taille": 40
+              },
+              "bureau": {
+                "forme": "ecran",
+                "couleur": "accent",
+                "x": 85,
+                "y": 58,
+                "taille": 26
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "saute",
+                "qui": "toi",
+                "duree": 0.5,
+                "hauteur": 10
+              },
+              {
+                "t": 1.0,
+                "action": "texte",
+                "x": 55,
+                "y": 40,
+                "texte": "FLUIDE",
+                "couleur": "accent2",
+                "duree": 2.6,
+                "taille": 12
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Pas assez",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "ssd": {
+                "forme": "serveur",
+                "couleur": "accent3",
+                "x": 15,
+                "y": 55,
+                "taille": 28
+              },
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 60,
+                "taille": 40
+              },
+              "bureau": {
+                "forme": "ecran",
+                "couleur": "accent",
+                "x": 85,
+                "y": 58,
+                "taille": 26
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 30,
+                "duree": 0.6
+              },
+              {
+                "t": 0.9,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 65,
+                "duree": 0.6
+              },
+              {
+                "t": 1.5,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 30,
+                "duree": 0.6
+              },
+              {
+                "t": 2.1,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 60,
+                "duree": 0.6
+              },
+              {
+                "t": 0.8,
+                "action": "lag",
+                "x": 50,
+                "y": 40,
+                "duree": 1.2
+              },
+              {
+                "t": 2.3,
+                "action": "texte",
+                "x": 55,
+                "y": 40,
+                "texte": "SACCADES",
+                "couleur": "rouge",
+                "duree": 1.5,
+                "taille": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Combien *il en faut* ?",
+      "items": [
+        "Seize gigas pour jouer",
+        "Trente-deux pour streamer",
+        "Plus, c'est rarement utile"
+      ],
+      "icones": [
+        "manette",
+        "live",
+        "croix"
+      ],
+      "voix": "Aujourd'hui, seize gigas suffisent pour la plupart des jeux. Trente-deux gigas, c'est confortable si tu streames en même temps. Au-delà, c'est rarement utile pour jouer."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu as *combien* de RAM ?",
+      "voix": "Et toi, tu as combien de RAM dans ton P.C. ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Seize, ça passe",
+          "Trente-deux !",
+          "Huit, au secours",
+          "GG",
+          "Je sais même pas"
+        ]
+      }
+    }
+  ]
+}

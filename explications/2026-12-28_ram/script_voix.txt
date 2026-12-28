@@ -1,0 +1,11 @@
+Quand tu achètes un P.C. gamer, on te parle toujours de la RAM. Seize gigas, trente-deux gigas. Mais ça sert à quoi, exactement ?
+
+La RAM, c'est la mémoire vive. Ton ordinateur y met ce dont le jeu a besoin tout de suite : la carte, les personnages, les sons. Elle est très rapide, mais elle se vide quand tu éteins.
+
+Imagine un bureau et une armoire. Le S.S.D., c'est l'armoire : il range tout, mais c'est loin. La RAM, c'est le bureau : petit, mais tout est sous la main.
+
+Exemple : avec assez de RAM, tout est sur le bureau et le jeu est fluide. Sans assez de RAM, l'ordinateur fait des allers-retours vers l'armoire, et ça saccade.
+
+Aujourd'hui, seize gigas suffisent pour la plupart des jeux. Trente-deux gigas, c'est confortable si tu streames en même temps. Au-delà, c'est rarement utile pour jouer.
+
+Et toi, tu as combien de RAM dans ton P.C. ? Dis-le en commentaire, et abonne-toi pour la suite.
