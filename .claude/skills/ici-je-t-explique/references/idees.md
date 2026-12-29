@@ -73,6 +73,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-26 | Le coach en esport (esport) | `videos/2026-12-26_Coach_esport.mp4` |
 | 2026-12-27 | Les emotes du chat (streaming) | `videos/2026-12-27_Emotes.mp4` |
 | 2026-12-28 | C'est quoi la RAM ? (technique) | `videos/2026-12-28_RAM.mp4` |
+| 2026-12-29 | Les boissons énergisantes (santé) | `videos/2026-12-29_Boissons_energisantes.mp4` |
 
 ---
 
