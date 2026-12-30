@@ -1,0 +1,215 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Les *abonnements* de jeux",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Un *Netflix* du jeu vidéo ?",
+      "voix": "Payer chaque mois pour jouer à des centaines de jeux, comme un Netflix du jeu vidéo. C'est le principe des abonnements. Mais est-ce vraiment une bonne affaire ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "manette",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un *catalogue* à volonté",
+      "detail": "Tant que tu paies",
+      "voix": "Tu paies un abonnement chaque mois, et tu as accès à un catalogue de jeux. Tu peux en essayer plein sans les acheter un par un.",
+      "illustration": {
+        "type": "icone",
+        "nom": "billet",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Mais les jeux *ne t'appartiennent pas*",
+      "detail": "Le catalogue tourne",
+      "voix": "Le piège, c'est que les jeux ne sont pas à toi. Le catalogue change chaque mois : des jeux arrivent, d'autres partent. Et si tu arrêtes de payer, tu perds l'accès.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Acheter *ou s'abonner*",
+      "voix": "Exemple : si tu achètes un jeu, il reste à toi. Avec l'abonnement, tu as plein de jeux d'un coup, mais un jour, ton jeu préféré quitte le catalogue.",
+      "fenetres": [
+        {
+          "titre": "Acheter",
+          "couleur": "accent2",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 20,
+                "taille": 42
+              },
+              "jeu": {
+                "forme": "manette",
+                "couleur": "accent",
+                "x": 65,
+                "y": 58,
+                "taille": 28
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "toi",
+                "x": 45,
+                "duree": 0.6
+              },
+              {
+                "t": 1.1,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "content"
+              },
+              {
+                "t": 1.2,
+                "action": "texte",
+                "x": 65,
+                "y": 40,
+                "texte": "À TOI",
+                "couleur": "accent2",
+                "duree": 2.4,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "S'abonner",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 15,
+                "taille": 42
+              },
+              "j0": {
+                "forme": "manette",
+                "couleur": "accent",
+                "x": 40,
+                "y": 60,
+                "taille": 22,
+                "visible": false
+              },
+              "j1": {
+                "forme": "manette",
+                "couleur": "accent2",
+                "x": 55,
+                "y": 60,
+                "taille": 22,
+                "visible": false
+              },
+              "j2": {
+                "forme": "manette",
+                "couleur": "accent3",
+                "x": 70,
+                "y": 60,
+                "taille": 22,
+                "visible": false
+              },
+              "j3": {
+                "forme": "manette",
+                "couleur": "blanc",
+                "x": 85,
+                "y": 60,
+                "taille": 22,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "apparait",
+                "qui": "j0"
+              },
+              {
+                "t": 0.55,
+                "action": "apparait",
+                "qui": "j1"
+              },
+              {
+                "t": 0.8,
+                "action": "apparait",
+                "qui": "j2"
+              },
+              {
+                "t": 1.05,
+                "action": "apparait",
+                "qui": "j3"
+              },
+              {
+                "t": 2.2,
+                "action": "disparait",
+                "qui": "j3"
+              },
+              {
+                "t": 2.3,
+                "action": "texte",
+                "x": 78,
+                "y": 40,
+                "texte": "RETIRÉ",
+                "couleur": "rouge",
+                "duree": 1.5,
+                "taille": 11
+              },
+              {
+                "t": 2.4,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "surpris"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "C'est *rentable* si…",
+      "items": [
+        "Tu joues à plein de jeux",
+        "Tu aimes découvrir",
+        "Tu finis vite tes jeux"
+      ],
+      "icones": [
+        "manette",
+        "oeil",
+        "chrono"
+      ],
+      "voix": "C'est rentable si tu joues à beaucoup de jeux différents, si tu aimes découvrir, et si tu finis tes jeux vite. Si tu joues toujours au même jeu, l'acheter coûte souvent moins cher."
+    },
+    {
+      "type": "fin",
+      "texte": "Abonnement *ou achat* ?",
+      "voix": "Et toi, tu préfères t'abonner ou acheter tes jeux ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Abonné, je découvre tout",
+          "J'achète, c'est à moi",
+          "Un peu des deux",
+          "GG",
+          "Mon jeu est parti..."
+        ]
+      }
+    }
+  ]
+}
