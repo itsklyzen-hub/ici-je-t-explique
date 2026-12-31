@@ -1,0 +1,203 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Les *succès* et trophées",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "Pourquoi on chasse *les succès* ?",
+      "voix": "Tu finis un jeu, et pourtant tu continues. Pour une petite notification et quelques points. Ce sont les succès, ou les trophées. Mais pourquoi on y tient autant ?",
+      "illustration": {
+        "type": "icone",
+        "nom": "trophee",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un *défi* récompensé",
+      "detail": "Une notification et des points",
+      "voix": "Un succès, c'est un défi fixé par le jeu : finir un niveau, battre un boss sans être touché, tout ramasser. Quand tu le réussis, une notification s'affiche, et tes amis peuvent le voir.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cible",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Né *en deux mille cinq*",
+      "detail": "Avec la Xbox trois cent soixante",
+      "voix": "Le système s'est popularisé en deux mille cinq, avec la Xbox trois cent soixante et son score de joueur. PlayStation a suivi quelques années plus tard avec ses trophées.",
+      "illustration": {
+        "type": "icone",
+        "nom": "console",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Le défi, *puis la récompense*",
+      "voix": "Exemple : le jeu te demande de battre le boss sans prendre un seul coup. Tu esquives, tu recommences dix fois, et enfin, succès débloqué.",
+      "fenetres": [
+        {
+          "titre": "Le défi",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 25,
+                "taille": 42
+              },
+              "boss": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 78,
+                "taille": 48,
+                "regard": "gauche",
+                "arme": true
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "tir",
+                "de": "boss",
+                "vers": "toi",
+                "duree": 0.4,
+                "rate": true
+              },
+              {
+                "t": 0.5,
+                "action": "saute",
+                "qui": "toi",
+                "duree": 0.6,
+                "hauteur": 20
+              },
+              {
+                "t": 1.6,
+                "action": "tir",
+                "de": "boss",
+                "vers": "toi",
+                "duree": 0.4,
+                "rate": true
+              },
+              {
+                "t": 1.7,
+                "action": "saute",
+                "qui": "toi",
+                "duree": 0.6,
+                "hauteur": 20
+              },
+              {
+                "t": 2.6,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "SANS ÊTRE TOUCHÉ",
+                "couleur": "accent",
+                "duree": 1.3,
+                "taille": 10
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Débloqué",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "toi": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 30,
+                "taille": 42
+              },
+              "t": {
+                "forme": "trophee",
+                "couleur": "accent",
+                "x": 68,
+                "y": 55,
+                "taille": 30,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "apparait",
+                "qui": "t"
+              },
+              {
+                "t": 0.6,
+                "action": "grandit",
+                "qui": "t",
+                "echelle": 1.3,
+                "duree": 0.5
+              },
+              {
+                "t": 0.8,
+                "action": "texte",
+                "x": 60,
+                "y": 38,
+                "texte": "SUCCÈS DÉBLOQUÉ",
+                "couleur": "accent",
+                "duree": 2.8,
+                "taille": 10
+              },
+              {
+                "t": 1.0,
+                "action": "expression",
+                "qui": "toi",
+                "expression": "content"
+              },
+              {
+                "t": 1.2,
+                "action": "saute",
+                "qui": "toi",
+                "duree": 0.5,
+                "hauteur": 12
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Pourquoi *ça marche*",
+      "items": [
+        "Un objectif clair",
+        "Récompense immédiate",
+        "On peut comparer"
+      ],
+      "icones": [
+        "cible",
+        "etoile",
+        "personne"
+      ],
+      "voix": "Ça marche parce que c'est un objectif clair, que la récompense arrive tout de suite, et qu'on peut se comparer à ses amis. Certains essaient même de tout débloquer dans un jeu."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu *chasses* les succès ?",
+      "voix": "Et toi, tu chasses les succès, ou tu t'en fiches ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Je veux tout débloquer",
+          "Je m'en fiche",
+          "Le dernier, impossible",
+          "GG",
+          "Juste les faciles"
+        ]
+      }
+    }
+  ]
+}
