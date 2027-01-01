@@ -1,0 +1,187 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *mercato* en esport",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "C'est quoi *le mercato* ?",
+      "voix": "Comme au football, les joueurs d'esport changent d'équipe. Et à la fin de chaque saison, c'est la grande période des transferts : le mercato.",
+      "illustration": {
+        "type": "icone",
+        "nom": "personne",
+        "couleur": "accent2"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Des joueurs *sous contrat*",
+      "detail": "Avec une date de fin",
+      "voix": "Un joueur pro signe un contrat avec son équipe, souvent pour une ou plusieurs années. Tant qu'il est sous contrat, il ne peut pas partir comme il veut.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Le *rachat* de contrat",
+      "detail": "L'autre équipe paie",
+      "voix": "Si une autre équipe le veut, elle doit racheter son contrat. On appelle ça un buyout. L'équipe qui perd son joueur touche de l'argent en échange.",
+      "illustration": {
+        "type": "icone",
+        "nom": "billet",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Le rachat, *puis le transfert*",
+      "voix": "Exemple : une équipe adverse propose un gros chèque pour ton meilleur joueur. Ton équipe accepte, et le joueur part rejoindre sa nouvelle équipe.",
+      "fenetres": [
+        {
+          "titre": "La négociation",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "a": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 20,
+                "taille": 42
+              },
+              "b": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 82,
+                "taille": 42,
+                "regard": "gauche"
+              },
+              "billet": {
+                "forme": "billet",
+                "couleur": "accent",
+                "x": 72,
+                "y": 55,
+                "taille": 28
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "billet",
+                "x": 30,
+                "duree": 1.0
+              },
+              {
+                "t": 0.5,
+                "action": "bulle",
+                "qui": "b",
+                "texte": "On le rachète !",
+                "duree": 1.2
+              },
+              {
+                "t": 1.6,
+                "action": "expression",
+                "qui": "a",
+                "expression": "content"
+              },
+              {
+                "t": 1.8,
+                "action": "texte",
+                "x": 52,
+                "y": 40,
+                "texte": "RACHAT",
+                "couleur": "accent",
+                "duree": 2.0,
+                "taille": 11
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Le transfert",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "j": {
+                "forme": "perso",
+                "couleur": "blanc",
+                "x": 20,
+                "taille": 42
+              },
+              "eq": {
+                "forme": "perso",
+                "couleur": "accent3",
+                "x": 85,
+                "taille": 42,
+                "regard": "gauche"
+              }
+            },
+            "actions": [
+              {
+                "t": 0.4,
+                "action": "deplace",
+                "qui": "j",
+                "x": 68,
+                "duree": 1.4
+              },
+              {
+                "t": 2.0,
+                "action": "saute",
+                "qui": "eq",
+                "duree": 0.5,
+                "hauteur": 10
+              },
+              {
+                "t": 2.0,
+                "action": "texte",
+                "x": 50,
+                "y": 40,
+                "texte": "NOUVELLE ÉQUIPE",
+                "couleur": "accent3",
+                "duree": 1.8,
+                "taille": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Ce qui *se joue*",
+      "items": [
+        "Des contrats longs",
+        "Des rachats chers",
+        "Des rumeurs partout"
+      ],
+      "icones": [
+        "horloge",
+        "billet",
+        "bulle"
+      ],
+      "voix": "C'est pour ça que les équipes font signer des contrats longs : un joueur en fin de contrat peut partir sans rien rapporter. Et pendant le mercato, les rumeurs tournent partout."
+    },
+    {
+      "type": "fin",
+      "texte": "Ton *meilleur transfert* ?",
+      "voix": "Et toi, c'est quoi le transfert qui t'a le plus surpris ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Celui de l'an dernier !",
+          "J'adore les rumeurs",
+          "Mon équipe a tout perdu",
+          "GG",
+          "Vivement la saison"
+        ]
+      }
+    }
+  ]
+}
