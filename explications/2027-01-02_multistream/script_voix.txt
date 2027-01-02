@@ -1,0 +1,11 @@
+Certains streamers sont en live sur plusieurs sites en même temps. Le même live, au même moment, sur deux ou trois plateformes. Ça s'appelle le multistream.
+
+Le principe est simple : ton logiciel de stream envoie la même vidéo vers plusieurs plateformes à la fois. Souvent avec un service qui fait le relais.
+
+Sur Twitch, les partenaires n'avaient pas le droit de le faire pendant longtemps. Depuis fin deux mille vingt-trois, c'est autorisé, avec quelques règles à respecter.
+
+Exemple : sur une seule plateforme, vingt personnes te regardent. Diffusé sur trois plateformes en même temps, de nouvelles personnes te découvrent ailleurs.
+
+Mais attention : il faut suivre plusieurs chats à la fois, avoir une bonne connexion, et respecter les règles de chaque plateforme, qui ne sont pas toutes les mêmes.
+
+Et toi, tu préfères streamer sur une seule plateforme ou partout à la fois ? Dis-le en commentaire, et abonne-toi pour la suite.

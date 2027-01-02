@@ -1,0 +1,180 @@
+{
+  "serie": "Ici je t'explique",
+  "titre": "Le *multistream*",
+  "sous_titres": true,
+  "scenes": [
+    {
+      "type": "accroche",
+      "texte": "C'est quoi *le multistream* ?",
+      "voix": "Certains streamers sont en live sur plusieurs sites en même temps. Le même live, au même moment, sur deux ou trois plateformes. Ça s'appelle le multistream.",
+      "illustration": {
+        "type": "icone",
+        "nom": "live",
+        "couleur": "accent3"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 1,
+      "texte": "Un live, *plusieurs plateformes*",
+      "detail": "Diffusé partout à la fois",
+      "voix": "Le principe est simple : ton logiciel de stream envoie la même vidéo vers plusieurs plateformes à la fois. Souvent avec un service qui fait le relais.",
+      "illustration": {
+        "type": "icones",
+        "noms": [
+          "camera",
+          "serveur",
+          "globe"
+        ],
+        "liens": "fleche"
+      }
+    },
+    {
+      "type": "point",
+      "numero": 2,
+      "texte": "Longtemps *interdit*",
+      "detail": "Autorisé depuis fin 2023",
+      "voix": "Sur Twitch, les partenaires n'avaient pas le droit de le faire pendant longtemps. Depuis fin deux mille vingt-trois, c'est autorisé, avec quelques règles à respecter.",
+      "illustration": {
+        "type": "icone",
+        "nom": "cadenas",
+        "couleur": "accent"
+      }
+    },
+    {
+      "type": "exemple",
+      "texte": "Une plateforme *ou trois*",
+      "voix": "Exemple : sur une seule plateforme, vingt personnes te regardent. Diffusé sur trois plateformes en même temps, de nouvelles personnes te découvrent ailleurs.",
+      "fenetres": [
+        {
+          "titre": "Une plateforme",
+          "couleur": "accent3",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "s": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 18,
+                "taille": 40
+              },
+              "e1": {
+                "forme": "ecran",
+                "couleur": "accent3",
+                "x": 62,
+                "y": 56,
+                "taille": 32
+              }
+            },
+            "actions": [
+              {
+                "t": 0.3,
+                "action": "compteur",
+                "x": 55,
+                "y": 38,
+                "de": 0,
+                "a": 20,
+                "suffixe": " viewers",
+                "duree": 2.2,
+                "couleur": "blanc",
+                "taille": 10
+              }
+            ]
+          }
+        },
+        {
+          "titre": "Multistream",
+          "couleur": "accent",
+          "saynete": {
+            "duree": 4.0,
+            "acteurs": {
+              "s": {
+                "forme": "perso",
+                "couleur": "accent2",
+                "x": 18,
+                "taille": 40
+              },
+              "e1": {
+                "forme": "ecran",
+                "couleur": "accent3",
+                "x": 55,
+                "y": 56,
+                "taille": 32
+              },
+              "e2": {
+                "forme": "telephone",
+                "couleur": "accent",
+                "x": 72,
+                "y": 56,
+                "taille": 30,
+                "visible": false
+              },
+              "e3": {
+                "forme": "globe",
+                "couleur": "accent2",
+                "x": 89,
+                "y": 56,
+                "taille": 28,
+                "visible": false
+              }
+            },
+            "actions": [
+              {
+                "t": 0.5,
+                "action": "apparait",
+                "qui": "e2"
+              },
+              {
+                "t": 0.8,
+                "action": "apparait",
+                "qui": "e3"
+              },
+              {
+                "t": 0.3,
+                "action": "compteur",
+                "x": 55,
+                "y": 38,
+                "de": 0,
+                "a": 60,
+                "suffixe": " viewers",
+                "duree": 2.2,
+                "couleur": "accent",
+                "taille": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Mais *attention*",
+      "items": [
+        "Plusieurs chats à lire",
+        "Une bonne connexion",
+        "Les règles de chaque site"
+      ],
+      "icones": [
+        "bulle",
+        "wifi",
+        "alerte"
+      ],
+      "voix": "Mais attention : il faut suivre plusieurs chats à la fois, avoir une bonne connexion, et respecter les règles de chaque plateforme, qui ne sont pas toutes les mêmes."
+    },
+    {
+      "type": "fin",
+      "texte": "Tu *multistreames* ?",
+      "voix": "Et toi, tu préfères streamer sur une seule plateforme ou partout à la fois ? Dis-le en commentaire, et abonne-toi pour la suite.",
+      "illustration": {
+        "type": "chat",
+        "messages": [
+          "Une seule, plus simple",
+          "Partout, pour grandir",
+          "Trois chats, l'enfer",
+          "GG",
+          "Je teste bientôt"
+        ]
+      }
+    }
+  ]
+}

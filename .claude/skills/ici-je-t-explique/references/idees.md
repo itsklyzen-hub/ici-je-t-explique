@@ -77,6 +77,7 @@ Une idée = une question + une accroche. Quand une vidéo est publiée, ajoute u
 | 2026-12-30 | Les abonnements de jeux vidéo (business) | `videos/2026-12-30_Abonnements.mp4` |
 | 2026-12-31 | Les succès et trophées (culture) | `videos/2026-12-31_Succes.mp4` |
 | 2027-01-01 | Le mercato en esport (esport) | `videos/2027-01-01_Mercato.mp4` |
+| 2027-01-02 | Le multistream (streaming) | `videos/2027-01-02_Multistream.mp4` |
 
 ---
 
